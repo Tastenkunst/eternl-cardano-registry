@@ -10,6 +10,9 @@
     "discord": "https://discord.gg/sYkFgRQFwG",
     "website": "https://mint.handle.me"
   },
+  "scripts": [
+    { "name": "ADA Handle Minting Policy", "scriptHash": "f0ff48bbb7bbe9d59a40f1ce90e9e9d0ff5002ec48f232b49ca0fb9a", "purpose": "MINT", "type": "NATIVE" }
+  ],
   "scriptMappings": {
     "names": {
       "Personalization": "Personalization"
