@@ -1,7 +1,7 @@
 {
   "metadata": {
-    "generatedAt": "2026-12-21T20:38:23.062Z",
-    "scriptCount": 2679,
+    "generatedAt": "2026-12-21T20:54:23.460Z",
+    "scriptCount": 2680,
     "projectCount": 118
   },
   "scripts": {
@@ -17767,6 +17767,12 @@
       "projectId": "ada-handle",
       "name": "ADA Handle Minting Policy",
       "purpose": "MINT",
+      "type": "NATIVE"
+    },
+    "d0496ab7c9be3c9947676328dbac37dcb39d0f0586a22f4ee9c49494": {
+      "projectId": "ada-handle",
+      "name": "Reference Script Address",
+      "purpose": "SPEND",
       "type": "NATIVE"
     }
   },

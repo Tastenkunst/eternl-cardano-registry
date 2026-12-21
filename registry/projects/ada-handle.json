@@ -11,7 +11,8 @@
     "website": "https://mint.handle.me"
   },
   "scripts": [
-    { "name": "ADA Handle Minting Policy", "scriptHash": "f0ff48bbb7bbe9d59a40f1ce90e9e9d0ff5002ec48f232b49ca0fb9a", "purpose": "MINT", "type": "NATIVE" }
+    { "name": "ADA Handle Minting Policy", "scriptHash": "f0ff48bbb7bbe9d59a40f1ce90e9e9d0ff5002ec48f232b49ca0fb9a", "purpose": "MINT", "type": "NATIVE" },
+    { "name": "Reference Script Address", "scriptHash": "d0496ab7c9be3c9947676328dbac37dcb39d0f0586a22f4ee9c49494", "purpose": "SPEND", "type": "NATIVE" }
   ],
   "scriptMappings": {
     "names": {
