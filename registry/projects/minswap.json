@@ -19,6 +19,7 @@
     "forum": "https://forum.minswap.org"
   },
   "scripts": [
+    { "name": "MasterChef Farming Policy", "scriptHash": "d195ca7db29f0f13a00cac7fca70426ff60bad4e1e87d3757fae8484", "purpose": "MINT", "type": "NATIVE" },
     { "name": "MIN Staking V2", "scriptHash": "6563d77a4da81a91831c68d192a3eeefb0340f1341518aae7ce2d48e", "purpose": "SPEND", "type": "PLUTUS", "plutusVersion": 2 }
   ],
 "scriptMappings": {

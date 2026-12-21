@@ -1,7 +1,7 @@
 {
   "metadata": {
-    "generatedAt": "2026-12-21T20:54:23.460Z",
-    "scriptCount": 2680,
+    "generatedAt": "2026-12-21T21:09:33.754Z",
+    "scriptCount": 2681,
     "projectCount": 118
   },
   "scripts": {
@@ -17773,6 +17773,12 @@
       "projectId": "ada-handle",
       "name": "Reference Script Address",
       "purpose": "SPEND",
+      "type": "NATIVE"
+    },
+    "d195ca7db29f0f13a00cac7fca70426ff60bad4e1e87d3757fae8484": {
+      "projectId": "minswap",
+      "name": "MasterChef Farming Policy",
+      "purpose": "MINT",
       "type": "NATIVE"
     }
   },
