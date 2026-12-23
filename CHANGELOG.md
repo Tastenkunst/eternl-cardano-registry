@@ -1,6 +1,6 @@
 # Changelog
 
-- Add 160 mainnet scripts and policies across 26 projects. Coverage includes FluidTokens parameter updates, jpg.store lending, Indigo governance, ADA Handle personalization, VyFinance vaults and 15 newly listed projects.
+- Add 165 mainnet scripts and policies across 27 projects, including 16 new listings. Coverage includes FluidTokens parameter updates, jpg.store lending, Indigo governance, ADA Handle personalization, VyFinance vaults and KWARXS collectible mints.
 
 - Register Minswap’s native MasterChef farming policy so wallets can identify harvest payouts that burn reward vouchers.
 

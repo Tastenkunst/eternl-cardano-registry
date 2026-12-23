@@ -1,0 +1,43 @@
+{
+  "label": "KWARXS",
+  "category": "COLLECTION",
+  "subCategory": "NFT",
+  "summary": "KWARXS RWA and RHINOX Series 1 collectibles.",
+  "scripts": [
+    {
+      "name": "RWA NFT Rare",
+      "scriptHash": "262a6653aa134bc04ee9786264673776e0de1cac3404d3884954a8ae",
+      "purpose": "MINT",
+      "type": "PLUTUS",
+      "plutusVersion": 2
+    },
+    {
+      "name": "RWA NFT Common",
+      "scriptHash": "f5e2d7b023dcd924aabf0af4c02ebf75ede61d3980dfa9c8d5f11784",
+      "purpose": "MINT",
+      "type": "PLUTUS",
+      "plutusVersion": 2
+    },
+    {
+      "name": "RWA NFT Legendary",
+      "scriptHash": "52d4f50ef88ad49451c09bd95bb8275089b7db1fd5169ccea8397aca",
+      "purpose": "MINT",
+      "type": "PLUTUS",
+      "plutusVersion": 2
+    },
+    {
+      "name": "RWA NFT Common (hyphenated)",
+      "scriptHash": "47b579e76f01852f56491a6c79d7adaa4d052fb35b9ed43fec192274",
+      "purpose": "MINT",
+      "type": "PLUTUS",
+      "plutusVersion": 2
+    },
+    {
+      "name": "RHINOX Season 1",
+      "scriptHash": "5028254d08505b203273de4cd3baa4c7c2710ed18096f63cf57e1b52",
+      "purpose": "MINT",
+      "type": "PLUTUS",
+      "plutusVersion": 2
+    }
+  ]
+}
