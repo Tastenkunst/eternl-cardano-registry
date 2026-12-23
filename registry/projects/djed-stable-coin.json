@@ -8,6 +8,12 @@
   "link": {
     "website": "https://djed.xyz"
   },
+  "scripts": [
+    { "name": "Djed Order Ticket", "scriptHash": "04ea363a127872366ef2d3186325a25a5cee8826ff8a79dc7c8fa671", "purpose": "MINT", "type": "PLUTUS", "plutusVersion": 2 },
+    { "name": "Djed Order", "scriptHash": "021a32ee5621d4e94df1d9bef6baa284a7cc75ba51bb5fb804c6c471", "purpose": "SPEND", "type": "PLUTUS", "plutusVersion": 2 },
+    { "name": "Djed Oracle Reference", "scriptHash": "89829415a9cdfb32a05122b1f0c0f495b80f57b00087bb62116651e8", "purpose": "SPEND", "type": "PLUTUS", "plutusVersion": 2 },
+    { "name": "Djed Reserves Reference", "scriptHash": "f780e15a96aa9ddeedd419404a9bb14c09a4c8deac716edeba87fe54", "purpose": "SPEND", "type": "PLUTUS", "plutusVersion": 2 }
+  ],
   "scriptMappings": {
     "names": {
       "DjedOracleNFT": "DjedOracleNFT",

@@ -1,0 +1,18 @@
+{
+  "label": "The Chosen Dux",
+  "category": "COMMUNITY",
+  "subCategory": "UNKNOWN",
+  "summary": "The Chosen Dux token ecosystem.",
+  "link": {
+    "website": "https://www.thechosendux.io/"
+  },
+  "scripts": [
+    {
+      "name": "DUX Rewards",
+      "scriptHash": "3d2ee5dd3631371834ce402c552e570652ed560a41d5b2d355b34433",
+      "purpose": "SPEND",
+      "type": "PLUTUS",
+      "plutusVersion": 3
+    }
+  ]
+}

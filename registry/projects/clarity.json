@@ -1,0 +1,165 @@
+{
+  "label": "Clarity",
+  "category": "COMMUNITY",
+  "subCategory": "UNKNOWN",
+  "summary": "Cardano DAO governance using the Agora protocol.",
+  "link": {
+    "website": "https://clarity.vote/"
+  },
+  "scripts": [
+    {
+      "name": "Cardano Builder DAO Stake",
+      "scriptHash": "2803fe6682ffa67cb967ff5a60e5cbcaee6e11150d7d8d38cc1cff2f",
+      "purpose": "SPEND",
+      "type": "PLUTUS",
+      "plutusVersion": 2
+    },
+    {
+      "name": "Cardano Builder DAO Proposal",
+      "scriptHash": "5b81eb9748ecf0f5142c1cf6c320577746f9a98c212632c7582e13bd",
+      "purpose": "SPEND",
+      "type": "PLUTUS",
+      "plutusVersion": 2
+    },
+    {
+      "name": "Cardano Builder DAO Stake Token",
+      "scriptHash": "2526139a6ce3ca4627e46afec4fd1aad71f44cdf06e01813a1c52840",
+      "purpose": "MINT",
+      "type": "PLUTUS",
+      "plutusVersion": 2
+    },
+    {
+      "name": "Cardano Builder DAO Round 2 Stake",
+      "scriptHash": "b4dff3b8714480aa99f08de3ce2ad96763e55b0e28da03d085bd4a12",
+      "purpose": "SPEND",
+      "type": "PLUTUS",
+      "plutusVersion": 2
+    },
+    {
+      "name": "Cardano Builder DAO Round 2 Proposal",
+      "scriptHash": "3af02bfc272fb422f6cca4177570a529e5f36915ee5078a40ed4f5c6",
+      "purpose": "SPEND",
+      "type": "PLUTUS",
+      "plutusVersion": 2
+    },
+    {
+      "name": "Cardano Builder DAO Round 2 Stake Token",
+      "scriptHash": "9425157406f8e98e19b2e6ad2598904d5c5f42792cd092e21be365f1",
+      "purpose": "MINT",
+      "type": "PLUTUS",
+      "plutusVersion": 2
+    },
+    {
+      "name": "Clarity DAO Stake",
+      "scriptHash": "251f79b3e18875ad4bf8b18ffc057b45068668b74b17fc7300bba002",
+      "purpose": "SPEND",
+      "type": "PLUTUS",
+      "plutusVersion": 2
+    },
+    {
+      "name": "Clarity DAO Proposal",
+      "scriptHash": "08921c4b5027814381c9c680d84e9852452c8850376a2938c760e706",
+      "purpose": "SPEND",
+      "type": "PLUTUS",
+      "plutusVersion": 2
+    },
+    {
+      "name": "Clarity DAO Stake Token",
+      "scriptHash": "b509bae825b87a3e69d5f0b8244ef77e28ae944e882205772229e080",
+      "purpose": "MINT",
+      "type": "PLUTUS",
+      "plutusVersion": 2
+    },
+    {
+      "name": "Talos Stake",
+      "scriptHash": "a526e8e977abd3e5ab8e455fa2b2b2b981722b95ce71dd6c44037e59",
+      "purpose": "SPEND",
+      "type": "PLUTUS",
+      "plutusVersion": 2
+    },
+    {
+      "name": "Talos Proposal",
+      "scriptHash": "2c476b908fa3a38f595f141c58f8faf2c6be62ec3abb3a28ee14f8b6",
+      "purpose": "SPEND",
+      "type": "PLUTUS",
+      "plutusVersion": 2
+    },
+    {
+      "name": "Talos Stake Token",
+      "scriptHash": "e6555416690ac087ab13ab50a750e03588d0000837e776257fdc1c11",
+      "purpose": "MINT",
+      "type": "PLUTUS",
+      "plutusVersion": 2
+    },
+    {
+      "name": "Talos Governor",
+      "scriptHash": "e0b484e14e1ade0b9b9991005eda9caa5889e324e4ea57ef732aa6e1",
+      "purpose": "SPEND",
+      "type": "PLUTUS",
+      "plutusVersion": 2
+    },
+    {
+      "name": "Talos Governor State Token",
+      "scriptHash": "aba3344b7ee9f9cf95a81b4d8624703b35ef83ac0f0349e6841bd894",
+      "purpose": "MINT",
+      "type": "PLUTUS",
+      "plutusVersion": 2
+    },
+    {
+      "name": "SHARDS Stake",
+      "scriptHash": "8495b7d8b6570e866fe458697a69f76a7063bad5da27b492c77cd49e",
+      "purpose": "SPEND",
+      "type": "PLUTUS",
+      "plutusVersion": 2
+    },
+    {
+      "name": "SHARDS Proposal",
+      "scriptHash": "841790a08fb9dbedf35fa8115c0bbe72e639fdc87e844cadcb531974",
+      "purpose": "SPEND",
+      "type": "PLUTUS",
+      "plutusVersion": 2
+    },
+    {
+      "name": "SHARDS Stake Token",
+      "scriptHash": "890306d16794f16a33ac8ff87e0882f6835c8578b0ee72d0f590fc12",
+      "purpose": "MINT",
+      "type": "PLUTUS",
+      "plutusVersion": 2
+    },
+    {
+      "name": "SUNDAE Stake",
+      "scriptHash": "dc241a417f7094b91e761afcaae942cfe729cd5b4b1ad5b9943951ca",
+      "purpose": "SPEND",
+      "type": "PLUTUS",
+      "plutusVersion": 2
+    },
+    {
+      "name": "SUNDAE Proposal",
+      "scriptHash": "65591bc62ea4c0ec3ebbc6f494539c5d4e66d729804380071e1983aa",
+      "purpose": "SPEND",
+      "type": "PLUTUS",
+      "plutusVersion": 2
+    },
+    {
+      "name": "SUNDAE Stake Token",
+      "scriptHash": "2cfcf524408e42041f993f87dc3c0d153ad73d006e7d1021475f637f",
+      "purpose": "MINT",
+      "type": "PLUTUS",
+      "plutusVersion": 2
+    },
+    {
+      "name": "SUNDAE Governor",
+      "scriptHash": "58404675dcd2b6b2a7f4c34f61df31cfb2c15c7f10edde444d1731c1",
+      "purpose": "SPEND",
+      "type": "PLUTUS",
+      "plutusVersion": 2
+    },
+    {
+      "name": "SUNDAE Governor State Token",
+      "scriptHash": "e936242b6c32f957ba318ba4e863c11fde28773b57e8da17c5e9355a",
+      "purpose": "MINT",
+      "type": "PLUTUS",
+      "plutusVersion": 2
+    }
+  ]
+}

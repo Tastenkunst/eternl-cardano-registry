@@ -12,7 +12,23 @@
   },
   "scripts": [
     { "name": "ADA Handle Minting Policy", "scriptHash": "f0ff48bbb7bbe9d59a40f1ce90e9e9d0ff5002ec48f232b49ca0fb9a", "purpose": "MINT", "type": "NATIVE" },
-    { "name": "Reference Script Address", "scriptHash": "d0496ab7c9be3c9947676328dbac37dcb39d0f0586a22f4ee9c49494", "purpose": "SPEND", "type": "NATIVE" }
+    { "name": "Reference Script Address", "scriptHash": "d0496ab7c9be3c9947676328dbac37dcb39d0f0586a22f4ee9c49494", "purpose": "SPEND", "type": "NATIVE" },
+    { "name": "Personalization v5", "scriptHash": "acbb75f1996b1f50a4a8719307695b6e280c6c3db0d50207c390b6dd", "purpose": "SPEND", "type": "PLUTUS", "plutusVersion": 2 },
+    { "name": "Personalization v4", "scriptHash": "4cd9e0bd6c1639f6c61d46288bc2094112cefa216ff501d75ccdea41", "purpose": "SPEND", "type": "PLUTUS", "plutusVersion": 2 },
+    { "name": "Subhandles v1", "scriptHash": "020c5d23c38087ae006e01926cba57ff0022287f9e6fafeb891b77a0", "purpose": "SPEND", "type": "PLUTUS", "plutusVersion": 2 },
+    { "name": "Handle Reference Proxy v1", "scriptHash": "39ce168123ee1cbde43c8b64ae13d7e654078e9e406e6d4a9129991b", "purpose": "SPEND", "type": "PLUTUS", "plutusVersion": 2 },
+    { "name": "Personalization Proxy v1", "scriptHash": "7cf105586f77934a524c9e78f8879a33460104f9578e9ac927f577e3", "purpose": "SPEND", "type": "PLUTUS", "plutusVersion": 3 },
+    { "name": "Legacy Settings and Reference Scripts", "scriptHash": "7e3a48aff0ddfadec229d13fe4ec544ff3cc4f044629d4e31e8359f0", "purpose": "SPEND", "type": "NATIVE" },
+    { "name": "Partner Cards", "scriptHash": "81914930ff49aa857d7a8d718015cdf7749c05ab85211b05d503ecaf", "purpose": "MINT", "type": "PLUTUS", "plutusVersion": 2 },
+    { "name": "Partner Card Metadata", "scriptHash": "c6b538720aecd97b555a2094b35c4214460bce2f74da632b56ea3098", "purpose": "SPEND", "type": "PLUTUS", "plutusVersion": 2 },
+    { "name": "Golden Ticket", "scriptHash": "96231dd65aee67d0b3498bb5d2e11be96b805cd0d954875b3a88c8d7", "purpose": "MINT", "type": "PLUTUS", "plutusVersion": 2 },
+    { "name": "Golden Ticket Metadata", "scriptHash": "d45cbe5bd1e4d22061a5f429650e44c5f7e926570fddd00e3c04181a", "purpose": "SPEND", "type": "PLUTUS", "plutusVersion": 2 },
+    { "name": "Crypto Logos Backgrounds", "scriptHash": "1ac72c03bfcbf54e3265c0f10ff7735141257a4c3dac44c19fdff505", "purpose": "MINT", "type": "PLUTUS", "plutusVersion": 2 },
+    { "name": "Crypto Logos Background Metadata", "scriptHash": "996f75721d72d8b6a5de553455a4130bed15813640690d0be51d2892", "purpose": "SPEND", "type": "PLUTUS", "plutusVersion": 2 },
+    { "name": "Personalization Backgrounds", "scriptHash": "eff984831006dc32c6dd1ba86eb76f76bcb802d7e24dc555b61adc5d", "purpose": "MINT", "type": "PLUTUS", "plutusVersion": 2 },
+    { "name": "Personalization Background Metadata", "scriptHash": "a58a4f0972493034af1ebfeb0031038346c3a78a41ca6d323f378134", "purpose": "SPEND", "type": "PLUTUS", "plutusVersion": 2 },
+    { "name": "Personalization Artwork", "scriptHash": "c61b603eada4802f4c3a1891702ae04d42b6110ca2a6d0fdc8343dff", "purpose": "MINT", "type": "PLUTUS", "plutusVersion": 2 },
+    { "name": "Personalization Accessories", "scriptHash": "7230b10e2268c67e002a2a6edc7c19287a336c0915799324ab19781d", "purpose": "MINT", "type": "PLUTUS", "plutusVersion": 2 }
   ],
   "scriptMappings": {
     "names": {

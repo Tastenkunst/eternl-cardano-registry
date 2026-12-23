@@ -1,0 +1,18 @@
+{
+  "label": "snek.fun",
+  "category": "DEFI",
+  "subCategory": "LAUNCHPAD",
+  "summary": "Token launchpad on Cardano.",
+  "link": {
+    "website": "https://snek.fun/"
+  },
+  "scripts": [
+    {
+      "name": "Curve NFT Policy",
+      "scriptHash": "63f947b8d9535bc4e4ce6919e3dc056547e8d30ada12f29aa5f826b8",
+      "purpose": "MINT",
+      "type": "PLUTUS",
+      "plutusVersion": 2
+    }
+  ]
+}

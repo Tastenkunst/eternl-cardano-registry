@@ -20,7 +20,15 @@
   },
   "scripts": [
     { "name": "MasterChef Farming Policy", "scriptHash": "d195ca7db29f0f13a00cac7fca70426ff60bad4e1e87d3757fae8484", "purpose": "MINT", "type": "NATIVE" },
-    { "name": "MIN Staking V2", "scriptHash": "6563d77a4da81a91831c68d192a3eeefb0340f1341518aae7ce2d48e", "purpose": "SPEND", "type": "PLUTUS", "plutusVersion": 2 }
+    { "name": "MIN Staking V2", "scriptHash": "6563d77a4da81a91831c68d192a3eeefb0340f1341518aae7ce2d48e", "purpose": "SPEND", "type": "PLUTUS", "plutusVersion": 2 },
+    { "name": "V2 Authen Minting Policy", "scriptHash": "f5808c2c990d86da54bfc97d89cee6efa20cd8461616359478d96b4c", "purpose": "MINT", "type": "PLUTUS", "plutusVersion": 2 },
+    { "name": "V2 Factory Contract", "scriptHash": "7bc5fbd41a95f561be84369631e0e35895efb0b73e0a7480bb9ed730", "purpose": "SPEND", "type": "PLUTUS", "plutusVersion": 2 },
+    { "name": "IDO Order", "scriptHash": "573b65398eaca109dddb1ca17454fff6cc3aea51a6a9543464e5cc5e", "purpose": "SPEND", "type": "PLUTUS", "plutusVersion": 2 },
+    { "name": "CIP-68 Metadata Management", "scriptHash": "3d4542ae47d8289b9c262e085dcdb0329a88832f47760d852ec97587", "purpose": "SPEND", "type": "PLUTUS", "plutusVersion": 2 },
+    { "name": "Stable Order (iBTC)", "scriptHash": "9fb4b54c367463bd3da3d2e8aa9357133ef7b489adb1cf9cb2e8dd70", "purpose": "SPEND", "type": "PLUTUS", "plutusVersion": 2 },
+    { "name": "Stable Order (iETH)", "scriptHash": "2c3a242850258ed3ebf501bb9515a159370de774a86fa70e27f24075", "purpose": "SPEND", "type": "PLUTUS", "plutusVersion": 2 },
+    { "name": "Stable Order (SOL)", "scriptHash": "baef35198c17567a43cf11a5d049b83f664241b35a666f5988f08092", "purpose": "SPEND", "type": "PLUTUS", "plutusVersion": 2 },
+    { "name": "Stable Order (USDT)", "scriptHash": "01dbf30889e419e67f38dde1cc0c265da01d83c42f868128a87376b6", "purpose": "SPEND", "type": "PLUTUS", "plutusVersion": 2 }
   ],
 "scriptMappings": {
     "names": {

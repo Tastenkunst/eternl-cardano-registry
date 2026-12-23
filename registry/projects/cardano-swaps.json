@@ -1,0 +1,25 @@
+{
+  "label": "Cardano Swaps",
+  "category": "DEFI",
+  "subCategory": "DEX",
+  "summary": "Peer-to-peer swaps on Cardano.",
+  "link": {
+    "website": "https://github.com/fallen-icarus/cardano-swaps"
+  },
+  "scripts": [
+    {
+      "name": "One-Way Swap",
+      "scriptHash": "1d6cff26bcab91d2061aad0bd259cbb7d76d25ced2eeaed5926a42ad",
+      "purpose": "SPEND",
+      "type": "PLUTUS",
+      "plutusVersion": 2
+    },
+    {
+      "name": "One-Way Swap Beacon",
+      "scriptHash": "c4d7d117d9ebcde6db28db40837ff2b1401e9eaaa6eecea9e070e209",
+      "purpose": "MINT",
+      "type": "PLUTUS",
+      "plutusVersion": 2
+    }
+  ]
+}

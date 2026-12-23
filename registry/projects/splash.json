@@ -11,7 +11,8 @@
     "website": "https://www.splash.trade"
   },
   "scripts": [
-    { "name": "Instant Order (deployment 2)", "scriptHash": "d9143ac63473b17a215d1b7484dfb6ac6b4a0005beb0e26a6ca02c96", "purpose": "SPEND", "type": "PLUTUS", "plutusVersion": 2 }
+    { "name": "Instant Order (deployment 2)", "scriptHash": "d9143ac63473b17a215d1b7484dfb6ac6b4a0005beb0e26a6ca02c96", "purpose": "SPEND", "type": "PLUTUS", "plutusVersion": 2 },
+    { "name": "Balance Pool Contract", "scriptHash": "c5283689ea30e0920c50adf77345b5809c05c962cc111e0f1d2dbedb", "purpose": "SPEND", "type": "PLUTUS", "plutusVersion": 2 }
   ],
   "scriptMappings": {
     "names": {

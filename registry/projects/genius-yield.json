@@ -10,7 +10,8 @@
     "website": "https://www.geniusyield.co"
   },
   "scripts": [
-    { "name": "DEX V2 Order", "scriptHash": "0a32c7d1a45fa861c8a68812919ba3ba187f2da6d84ff684385b2064", "purpose": "SPEND", "type": "PLUTUS", "plutusVersion": 3 }
+    { "name": "DEX V2 Order", "scriptHash": "0a32c7d1a45fa861c8a68812919ba3ba187f2da6d84ff684385b2064", "purpose": "SPEND", "type": "PLUTUS", "plutusVersion": 3 },
+    { "name": "DEX Order NFT Policy v1.1", "scriptHash": "642c1f7bf79ca48c0f97239fcb2f3b42b92f2548184ab394e1e1e503", "purpose": "MINT", "type": "PLUTUS", "plutusVersion": 2 }
   ],
   "scriptMappings": {
     "names": {

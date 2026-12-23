@@ -9,6 +9,11 @@
     "x": "https://x.com/wingriderscom",
     "linktree": "https://linktr.ee/wingriders"
   },
+  "scripts": [
+    { "name": "V2: Factory", "scriptHash": "c57b588ebda735d49008d47afde48198ec37062d6ceb758803515013", "purpose": "SPEND", "type": "PLUTUS", "plutusVersion": 2 },
+    { "name": "V2: Pool Validity Minting Policy", "scriptHash": "6fdc63a1d71dc2c65502b79baae7fb543185702b12c3c5fb639ed737", "purpose": "MINT", "type": "PLUTUS", "plutusVersion": 2 },
+    { "name": "Pool Interaction", "scriptHash": "d35d601b992cd682f20827a0e2b3816c75d205ca909ac461dd38013b", "purpose": "SPEND", "type": "PLUTUS", "plutusVersion": 2 }
+  ],
   "scriptMappings": {
     "names": {
       "WingRidersCPPState": "WingRidersCPPState",

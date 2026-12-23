@@ -1,0 +1,37 @@
+{
+  "label": "Empowa",
+  "category": "DEFI",
+  "subCategory": "UNKNOWN",
+  "summary": "Housing finance on Cardano.",
+  "link": {
+    "website": "https://empowa.io/"
+  },
+  "scripts": [
+    {
+      "name": "Collateral Redemption v1.2",
+      "scriptHash": "9ca79a5bacb94a66fd05710bf31af67bcfc6da5d57862354a2fd7c0e",
+      "purpose": "SPEND",
+      "type": "PLUTUS",
+      "plutusVersion": 3
+    },
+    {
+      "name": "Collateral v1.2",
+      "scriptHash": "a8b19200b182a42099087f366cb7a36f5f37ac25e8fd8e04e6b147f7",
+      "purpose": "MINT",
+      "type": "NATIVE"
+    },
+    {
+      "name": "Collateral Redemption v1.5",
+      "scriptHash": "bec8a3e8a837e307467a862b1c45c15ee6a708882ed14df95b3da319",
+      "purpose": "SPEND",
+      "type": "PLUTUS",
+      "plutusVersion": 3
+    },
+    {
+      "name": "Collateral v1.5",
+      "scriptHash": "feabfd242cdef021b1b8b4391b85aa286779c09d7834e98f49250d52",
+      "purpose": "MINT",
+      "type": "NATIVE"
+    }
+  ]
+}

@@ -1,0 +1,15 @@
+{
+  "label": "GoldMine Arcade",
+  "category": "GAMING",
+  "subCategory": "UNKNOWN",
+  "summary": "Arcade rewards in Digital Silver.",
+  "scripts": [
+    {
+      "name": "Digital Silver Rewards",
+      "scriptHash": "d908e832bb71ce3c602db1acc68aee56124a4680285bb15a66c8c5b8",
+      "purpose": "SPEND",
+      "type": "PLUTUS",
+      "plutusVersion": 3
+    }
+  ]
+}

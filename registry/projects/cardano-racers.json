@@ -1,0 +1,158 @@
+{
+  "label": "Cardano Racers",
+  "category": "GAMING",
+  "subCategory": "UNKNOWN",
+  "summary": "Cardano racing with car and driver collectibles.",
+  "link": {
+    "website": "https://www.cardanoracers.com/"
+  },
+  "scripts": [
+    {
+      "name": "Race Slot 81a13325",
+      "scriptHash": "81a13325589fa2f69494255d34480a661d8515c543c82103c6079fb4",
+      "purpose": "SPEND",
+      "type": "PLUTUS",
+      "plutusVersion": 2
+    },
+    {
+      "name": "Race Slot 9fd424d6",
+      "scriptHash": "9fd424d6c750dc52a9e961fbfd77df6ff7392a834ebcd1ad8ae5ebd1",
+      "purpose": "SPEND",
+      "type": "PLUTUS",
+      "plutusVersion": 2
+    },
+    {
+      "name": "Race Slot 5fb3876e",
+      "scriptHash": "5fb3876ebe7a9750af3e5888b0cbdb25f565835c7e08da803a5e1ff9",
+      "purpose": "SPEND",
+      "type": "PLUTUS",
+      "plutusVersion": 2
+    },
+    {
+      "name": "Race Slot c9e7a536",
+      "scriptHash": "c9e7a536ab7ee5e87335fc8e2764e05ee075507f0545bcd3f457e152",
+      "purpose": "SPEND",
+      "type": "PLUTUS",
+      "plutusVersion": 2
+    },
+    {
+      "name": "Race Slot 7bcef946",
+      "scriptHash": "7bcef9464f22e7c2685a1c7e50659265dc907067cf6315fb95a17d3e",
+      "purpose": "SPEND",
+      "type": "PLUTUS",
+      "plutusVersion": 2
+    },
+    {
+      "name": "Race Slot 2e0c9bc5",
+      "scriptHash": "2e0c9bc5c0bd874e1b3ee4ffbc45bd8a933abb6cc20e2346eea26e84",
+      "purpose": "SPEND",
+      "type": "PLUTUS",
+      "plutusVersion": 2
+    },
+    {
+      "name": "Race Slot 2003d166",
+      "scriptHash": "2003d1660cf11bd0a733bc4b2ec148930d3683edf715b5dd1d99ad4f",
+      "purpose": "SPEND",
+      "type": "PLUTUS",
+      "plutusVersion": 2
+    },
+    {
+      "name": "Race Slot 292c0fac",
+      "scriptHash": "292c0facdec3ad77c17ead436d52c6b02075a57f246f3a296a28da26",
+      "purpose": "SPEND",
+      "type": "PLUTUS",
+      "plutusVersion": 2
+    },
+    {
+      "name": "Race Slot 8acf7d32",
+      "scriptHash": "8acf7d32507ea4d36d9c9e808ae0dd6805935c241c4665d0607ca91d",
+      "purpose": "SPEND",
+      "type": "PLUTUS",
+      "plutusVersion": 2
+    },
+    {
+      "name": "Race Slot f5efaa99",
+      "scriptHash": "f5efaa993671b6274b696065fc75f4da6a80529bb79c83708376eaf2",
+      "purpose": "SPEND",
+      "type": "PLUTUS",
+      "plutusVersion": 2
+    },
+    {
+      "name": "Race Slot eba1e79b",
+      "scriptHash": "eba1e79b286981b8ebe7c7633fc6471b171b50cc8ed3ff39a4b83230",
+      "purpose": "SPEND",
+      "type": "PLUTUS",
+      "plutusVersion": 2
+    },
+    {
+      "name": "Race Slot 7bd898df",
+      "scriptHash": "7bd898dff4f3ed3bc308c328e21ffe989fc669bb69907ed72519d06d",
+      "purpose": "SPEND",
+      "type": "PLUTUS",
+      "plutusVersion": 2
+    },
+    {
+      "name": "Race Slot b141407e",
+      "scriptHash": "b141407e961591510d3432df496dd1023bb3c29676032e3f4bfcba3f",
+      "purpose": "SPEND",
+      "type": "PLUTUS",
+      "plutusVersion": 2
+    },
+    {
+      "name": "Race Slot 6e78d2fb",
+      "scriptHash": "6e78d2fb537e5e3c33bf20af690d0236c0c19c15127e36d314d3bbaf",
+      "purpose": "SPEND",
+      "type": "PLUTUS",
+      "plutusVersion": 2
+    },
+    {
+      "name": "Race Slot 6b507547",
+      "scriptHash": "6b507547a08f9ba1542f77e39a085821ec6dd7a6ea0d1bc344eb25f9",
+      "purpose": "SPEND",
+      "type": "PLUTUS",
+      "plutusVersion": 2
+    },
+    {
+      "name": "Race Slot c308d84a",
+      "scriptHash": "c308d84ae2c41148e1c98dba85c51dee8f2c737b38f062bc1ba16afb",
+      "purpose": "SPEND",
+      "type": "PLUTUS",
+      "plutusVersion": 2
+    },
+    {
+      "name": "Race Slot 823a04ea",
+      "scriptHash": "823a04eaa6d1bcbbeda6796ffc3c5ac661bfc5b235a153dc8ef0c787",
+      "purpose": "SPEND",
+      "type": "PLUTUS",
+      "plutusVersion": 2
+    },
+    {
+      "name": "Race Slot 260b6bfa",
+      "scriptHash": "260b6bfa127f23c1cb3e9cd9ef256e1d4ae800ec18db1be812235b27",
+      "purpose": "SPEND",
+      "type": "PLUTUS",
+      "plutusVersion": 2
+    },
+    {
+      "name": "Race Slot b824dd14",
+      "scriptHash": "b824dd14ae7adeb64f24a4e99433675466587bedc3ba6d661ee2910a",
+      "purpose": "SPEND",
+      "type": "PLUTUS",
+      "plutusVersion": 2
+    },
+    {
+      "name": "Race Reward",
+      "scriptHash": "353ad54a386f93f46a5852d6afade11eb75d92b36302af40f4694521",
+      "purpose": "MINT",
+      "type": "PLUTUS",
+      "plutusVersion": 2
+    },
+    {
+      "name": "NITRO",
+      "scriptHash": "a62323c9d12f05cfa4752d54108fa391fa44490f9dd538b1a7d48de3",
+      "purpose": "MINT",
+      "type": "PLUTUS",
+      "plutusVersion": 2
+    }
+  ]
+}

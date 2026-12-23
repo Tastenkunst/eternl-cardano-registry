@@ -1,0 +1,25 @@
+{
+  "label": "House of Titans",
+  "category": "DEFI",
+  "subCategory": "STAKING",
+  "summary": "TITAN token staking.",
+  "link": {
+    "website": "https://houseoftitans.io/"
+  },
+  "scripts": [
+    {
+      "name": "TITAN Stake",
+      "scriptHash": "a952a57ef2f06280de53cc41580e7de2f4ba0dde83eec2a8d68bf7d8",
+      "purpose": "MINT",
+      "type": "PLUTUS",
+      "plutusVersion": 3
+    },
+    {
+      "name": "TITAN Configuration",
+      "scriptHash": "198562a60f773627f7f9ad47d0baa2b811088c44c86afb15e064a783",
+      "purpose": "SPEND",
+      "type": "PLUTUS",
+      "plutusVersion": 3
+    }
+  ]
+}

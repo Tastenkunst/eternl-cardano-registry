@@ -73,6 +73,76 @@
       "purpose": "SPEND",
       "type": "PLUTUS",
       "plutusVersion": 2
+    },
+    {
+      "name": "INDY staking (v3)",
+      "scriptHash": "112996eb011f20eacc28ded86cde177a53ed22264e0131199c983a7e",
+      "purpose": "SPEND",
+      "type": "PLUTUS",
+      "plutusVersion": 3
+    },
+    {
+      "name": "Stability Pool (v4)",
+      "scriptHash": "1c53ed6f616687b340ac83072ec65a9787583c01d6bae0314e1d61d0",
+      "purpose": "SPEND",
+      "type": "PLUTUS",
+      "plutusVersion": 3
+    },
+    {
+      "name": "Governance (v3)",
+      "scriptHash": "578db3783ea967554812e837040e25fbd376ee61d24c024ccdc4c863",
+      "purpose": "SPEND",
+      "type": "PLUTUS",
+      "plutusVersion": 2
+    },
+    {
+      "name": "Poll Manager (v3)",
+      "scriptHash": "0b26e6c1a098434684f1028561705194b456ebbc8bd7e3e0e070a885",
+      "purpose": "SPEND",
+      "type": "PLUTUS",
+      "plutusVersion": 2
+    },
+    {
+      "name": "Poll Shard (v3)",
+      "scriptHash": "2b54b48d17c9689751d7c57d92b3daca98b28bf0b065dd4d49daa0c8",
+      "purpose": "SPEND",
+      "type": "PLUTUS",
+      "plutusVersion": 2
+    },
+    {
+      "name": "Poll Shard (v4)",
+      "scriptHash": "814dc78cc5e5076ecffee9a2a0d9e0502531cc5d3f93de90b01c5a03",
+      "purpose": "SPEND",
+      "type": "PLUTUS",
+      "plutusVersion": 3
+    },
+    {
+      "name": "Upgrade (v3)",
+      "scriptHash": "e0612a2268eab843de10df4d02aaeafbc915b537dfe6ce1fc6e8d323",
+      "purpose": "SPEND",
+      "type": "PLUTUS",
+      "plutusVersion": 2
+    },
+    {
+      "name": "Treasury (v4)",
+      "scriptHash": "46ffe1d162ef5c1c4d4c0b92eb410e8148c59c547952ebac39622abd",
+      "purpose": "SPEND",
+      "type": "PLUTUS",
+      "plutusVersion": 3
+    },
+    {
+      "name": "Order Book (v2)",
+      "scriptHash": "d5c1360584a962b43f6acd8a511e23d28896deb9c45a218db3bc857c",
+      "purpose": "SPEND",
+      "type": "PLUTUS",
+      "plutusVersion": 3
+    },
+    {
+      "name": "iAsset Registry (v1)",
+      "scriptHash": "a9c613a0e6f6bef5a4f6b1d15f8bdd5b1105fede0a3c380d1a920028",
+      "purpose": "SPEND",
+      "type": "PLUTUS",
+      "plutusVersion": 3
     }
   ],
   "scriptMappings": {

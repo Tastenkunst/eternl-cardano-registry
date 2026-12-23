@@ -1,0 +1,39 @@
+{
+  "label": "HOSKY",
+  "category": "COLLECTION",
+  "subCategory": "NFT",
+  "summary": "HOSKYmoji collectibles.",
+  "link": {
+    "website": "https://hosky.io/"
+  },
+  "scripts": [
+    {
+      "name": "HOSKYmoji Metadata",
+      "scriptHash": "ba226514c83d54bb29ea69834e242b5afa1109ca1696a987d4fbdfe3",
+      "purpose": "SPEND",
+      "type": "PLUTUS",
+      "plutusVersion": 2
+    },
+    {
+      "name": "HOSKYmoji",
+      "scriptHash": "7a958528c82ef36d65f5f19d3fff0ceea416952c89f07035a1b94e03",
+      "purpose": "MINT",
+      "type": "PLUTUS",
+      "plutusVersion": 2
+    },
+    {
+      "name": "HOSKY Handle Backgrounds",
+      "scriptHash": "1b0c774e56c2513dd729727b8a6297b662090a77a1714cf137176445",
+      "purpose": "MINT",
+      "type": "PLUTUS",
+      "plutusVersion": 2
+    },
+    {
+      "name": "HOSKY Handle Background Metadata",
+      "scriptHash": "9b31f12230539182918d37de79f5b577937711bc52d8b8d65af56c08",
+      "purpose": "SPEND",
+      "type": "PLUTUS",
+      "plutusVersion": 2
+    }
+  ]
+}

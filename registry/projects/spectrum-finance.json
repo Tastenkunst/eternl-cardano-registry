@@ -11,7 +11,8 @@
   },
   "scripts": [
     { "name": "Swap Order", "scriptHash": "905ab869961b094f1b8197278cfe15b45cbe49fa8f32c6b014f85a2d", "purpose": "SPEND", "type": "PLUTUS", "plutusVersion": 2 },
-    { "name": "Pool V3", "scriptHash": "cb684a69e78907a9796b21fc150a758af5f2805e5ed5d5a8ce9f76f1", "purpose": "SPEND", "type": "PLUTUS", "plutusVersion": 2 }
+    { "name": "Pool V3", "scriptHash": "cb684a69e78907a9796b21fc150a758af5f2805e5ed5d5a8ce9f76f1", "purpose": "SPEND", "type": "PLUTUS", "plutusVersion": 2 },
+    { "name": "Pool V3 Liquidity Order", "scriptHash": "fceb645fdc06550d62065bc0f95318e8dcd71e6a8c13c05f313b246d", "purpose": "SPEND", "type": "PLUTUS", "plutusVersion": 2 }
   ],
   "scriptMappings": {
     "names": {

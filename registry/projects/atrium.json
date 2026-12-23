@@ -1,0 +1,53 @@
+{
+  "label": "Atrium",
+  "category": "DEFI",
+  "subCategory": "STAKING",
+  "summary": "Staking baskets, profiles and ATMA locks.",
+  "link": {
+    "website": "https://atrium.io/"
+  },
+  "scripts": [
+    {
+      "name": "ATMA Lock",
+      "scriptHash": "dd9003ddcb1431d7efa55db2ec9fd0e2b0a4a3985ca4b31fa9bc5529",
+      "purpose": "MINT",
+      "type": "PLUTUS",
+      "plutusVersion": 3
+    },
+    {
+      "name": "ATMA Lock (earlier deployment)",
+      "scriptHash": "b515eff0a36ad43af1cfa5cd4d5a8a4444eb3ffea1eafa57b2bb9a26",
+      "purpose": "MINT",
+      "type": "PLUTUS",
+      "plutusVersion": 3
+    },
+    {
+      "name": "Diffusion Stake Pool",
+      "scriptHash": "6d50ac9bbaa793fa5192a58ff40a5e2899b0cdc184618d0a1f024bd6",
+      "purpose": "SPEND",
+      "type": "PLUTUS",
+      "plutusVersion": 2
+    },
+    {
+      "name": "Diffusion Basket Token",
+      "scriptHash": "5ff54dd03373636ecc9930a87dfe100edbba4d5a81b789aad54315ef",
+      "purpose": "MINT",
+      "type": "PLUTUS",
+      "plutusVersion": 2
+    },
+    {
+      "name": "Profile",
+      "scriptHash": "5bb425e01f981adef5c6b154723ef53132a553f5289d04fdbb6e2d98",
+      "purpose": "SPEND",
+      "type": "PLUTUS",
+      "plutusVersion": 2
+    },
+    {
+      "name": "ATMA Lock (initial deployment)",
+      "scriptHash": "5ff83c051adf35753a15389eafbf8dc8cdd18bbc8b8afdc1e82f552d",
+      "purpose": "MINT",
+      "type": "PLUTUS",
+      "plutusVersion": 3
+    }
+  ]
+}

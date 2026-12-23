@@ -1,8 +1,8 @@
 {
   "metadata": {
-    "generatedAt": "2026-12-21T21:09:33.754Z",
-    "scriptCount": 2681,
-    "projectCount": 118
+    "generatedAt": "2026-12-23T11:54:24.851Z",
+    "scriptCount": 2841,
+    "projectCount": 133
   },
   "scripts": {
     "c0c671fba483641a71bb92d3a8b7c52c90bf1c01e2b83116ad7d4536": {
@@ -17780,6 +17780,1122 @@
       "name": "MasterChef Farming Policy",
       "purpose": "MINT",
       "type": "NATIVE"
+    },
+    "acbb75f1996b1f50a4a8719307695b6e280c6c3db0d50207c390b6dd": {
+      "projectId": "ada-handle",
+      "name": "Personalization v5",
+      "purpose": "SPEND",
+      "type": "PLUTUS",
+      "plutusVersion": 2
+    },
+    "4cd9e0bd6c1639f6c61d46288bc2094112cefa216ff501d75ccdea41": {
+      "projectId": "ada-handle",
+      "name": "Personalization v4",
+      "purpose": "SPEND",
+      "type": "PLUTUS",
+      "plutusVersion": 2
+    },
+    "020c5d23c38087ae006e01926cba57ff0022287f9e6fafeb891b77a0": {
+      "projectId": "ada-handle",
+      "name": "Subhandles v1",
+      "purpose": "SPEND",
+      "type": "PLUTUS",
+      "plutusVersion": 2
+    },
+    "39ce168123ee1cbde43c8b64ae13d7e654078e9e406e6d4a9129991b": {
+      "projectId": "ada-handle",
+      "name": "Handle Reference Proxy v1",
+      "purpose": "SPEND",
+      "type": "PLUTUS",
+      "plutusVersion": 2
+    },
+    "7cf105586f77934a524c9e78f8879a33460104f9578e9ac927f577e3": {
+      "projectId": "ada-handle",
+      "name": "Personalization Proxy v1",
+      "purpose": "SPEND",
+      "type": "PLUTUS",
+      "plutusVersion": 3
+    },
+    "7e3a48aff0ddfadec229d13fe4ec544ff3cc4f044629d4e31e8359f0": {
+      "projectId": "ada-handle",
+      "name": "Legacy Settings and Reference Scripts",
+      "purpose": "SPEND",
+      "type": "NATIVE"
+    },
+    "81914930ff49aa857d7a8d718015cdf7749c05ab85211b05d503ecaf": {
+      "projectId": "ada-handle",
+      "name": "Partner Cards",
+      "purpose": "MINT",
+      "type": "PLUTUS",
+      "plutusVersion": 2
+    },
+    "c6b538720aecd97b555a2094b35c4214460bce2f74da632b56ea3098": {
+      "projectId": "ada-handle",
+      "name": "Partner Card Metadata",
+      "purpose": "SPEND",
+      "type": "PLUTUS",
+      "plutusVersion": 2
+    },
+    "96231dd65aee67d0b3498bb5d2e11be96b805cd0d954875b3a88c8d7": {
+      "projectId": "ada-handle",
+      "name": "Golden Ticket",
+      "purpose": "MINT",
+      "type": "PLUTUS",
+      "plutusVersion": 2
+    },
+    "d45cbe5bd1e4d22061a5f429650e44c5f7e926570fddd00e3c04181a": {
+      "projectId": "ada-handle",
+      "name": "Golden Ticket Metadata",
+      "purpose": "SPEND",
+      "type": "PLUTUS",
+      "plutusVersion": 2
+    },
+    "1ac72c03bfcbf54e3265c0f10ff7735141257a4c3dac44c19fdff505": {
+      "projectId": "ada-handle",
+      "name": "Crypto Logos Backgrounds",
+      "purpose": "MINT",
+      "type": "PLUTUS",
+      "plutusVersion": 2
+    },
+    "996f75721d72d8b6a5de553455a4130bed15813640690d0be51d2892": {
+      "projectId": "ada-handle",
+      "name": "Crypto Logos Background Metadata",
+      "purpose": "SPEND",
+      "type": "PLUTUS",
+      "plutusVersion": 2
+    },
+    "eff984831006dc32c6dd1ba86eb76f76bcb802d7e24dc555b61adc5d": {
+      "projectId": "ada-handle",
+      "name": "Personalization Backgrounds",
+      "purpose": "MINT",
+      "type": "PLUTUS",
+      "plutusVersion": 2
+    },
+    "a58a4f0972493034af1ebfeb0031038346c3a78a41ca6d323f378134": {
+      "projectId": "ada-handle",
+      "name": "Personalization Background Metadata",
+      "purpose": "SPEND",
+      "type": "PLUTUS",
+      "plutusVersion": 2
+    },
+    "c61b603eada4802f4c3a1891702ae04d42b6110ca2a6d0fdc8343dff": {
+      "projectId": "ada-handle",
+      "name": "Personalization Artwork",
+      "purpose": "MINT",
+      "type": "PLUTUS",
+      "plutusVersion": 2
+    },
+    "7230b10e2268c67e002a2a6edc7c19287a336c0915799324ab19781d": {
+      "projectId": "ada-handle",
+      "name": "Personalization Accessories",
+      "purpose": "MINT",
+      "type": "PLUTUS",
+      "plutusVersion": 2
+    },
+    "0291ae7aebaf064b785542093c2b13169effb34462301e68d4b44f43": {
+      "projectId": "asteria",
+      "name": "Ship and Pilot",
+      "purpose": "SPEND",
+      "type": "PLUTUS",
+      "plutusVersion": 3
+    },
+    "3babcffc6102ec25ced40e1a24fba20371925c46f0299b2b9456360e": {
+      "projectId": "asteria",
+      "name": "Fuel",
+      "purpose": "MINT",
+      "type": "PLUTUS",
+      "plutusVersion": 3
+    },
+    "d55e332cd46d2abfe24dfa0558c2dedd0114d00424352eb807aac137": {
+      "projectId": "asteria",
+      "name": "Game State",
+      "purpose": "SPEND",
+      "type": "PLUTUS",
+      "plutusVersion": 3
+    },
+    "eb55e440da235c80974c7883b0920c06b31ddac66c12c238626266e9": {
+      "projectId": "atlas-de-fi",
+      "name": "ATLAS Stake",
+      "purpose": "MINT",
+      "type": "PLUTUS",
+      "plutusVersion": 3
+    },
+    "f2496a27f1187a2d9e048464381521cb55ed7ea4d6ba999e9b4f9c0c": {
+      "projectId": "atlas-de-fi",
+      "name": "ATLAS Configuration",
+      "purpose": "SPEND",
+      "type": "PLUTUS",
+      "plutusVersion": 3
+    },
+    "dd9003ddcb1431d7efa55db2ec9fd0e2b0a4a3985ca4b31fa9bc5529": {
+      "projectId": "atrium",
+      "name": "ATMA Lock",
+      "purpose": "MINT",
+      "type": "PLUTUS",
+      "plutusVersion": 3
+    },
+    "b515eff0a36ad43af1cfa5cd4d5a8a4444eb3ffea1eafa57b2bb9a26": {
+      "projectId": "atrium",
+      "name": "ATMA Lock (earlier deployment)",
+      "purpose": "MINT",
+      "type": "PLUTUS",
+      "plutusVersion": 3
+    },
+    "6d50ac9bbaa793fa5192a58ff40a5e2899b0cdc184618d0a1f024bd6": {
+      "projectId": "atrium",
+      "name": "Diffusion Stake Pool",
+      "purpose": "SPEND",
+      "type": "PLUTUS",
+      "plutusVersion": 2
+    },
+    "5ff54dd03373636ecc9930a87dfe100edbba4d5a81b789aad54315ef": {
+      "projectId": "atrium",
+      "name": "Diffusion Basket Token",
+      "purpose": "MINT",
+      "type": "PLUTUS",
+      "plutusVersion": 2
+    },
+    "5bb425e01f981adef5c6b154723ef53132a553f5289d04fdbb6e2d98": {
+      "projectId": "atrium",
+      "name": "Profile",
+      "purpose": "SPEND",
+      "type": "PLUTUS",
+      "plutusVersion": 2
+    },
+    "5ff83c051adf35753a15389eafbf8dc8cdd18bbc8b8afdc1e82f552d": {
+      "projectId": "atrium",
+      "name": "ATMA Lock (initial deployment)",
+      "purpose": "MINT",
+      "type": "PLUTUS",
+      "plutusVersion": 3
+    },
+    "81a13325589fa2f69494255d34480a661d8515c543c82103c6079fb4": {
+      "projectId": "cardano-racers",
+      "name": "Race Slot 81a13325",
+      "purpose": "SPEND",
+      "type": "PLUTUS",
+      "plutusVersion": 2
+    },
+    "9fd424d6c750dc52a9e961fbfd77df6ff7392a834ebcd1ad8ae5ebd1": {
+      "projectId": "cardano-racers",
+      "name": "Race Slot 9fd424d6",
+      "purpose": "SPEND",
+      "type": "PLUTUS",
+      "plutusVersion": 2
+    },
+    "5fb3876ebe7a9750af3e5888b0cbdb25f565835c7e08da803a5e1ff9": {
+      "projectId": "cardano-racers",
+      "name": "Race Slot 5fb3876e",
+      "purpose": "SPEND",
+      "type": "PLUTUS",
+      "plutusVersion": 2
+    },
+    "c9e7a536ab7ee5e87335fc8e2764e05ee075507f0545bcd3f457e152": {
+      "projectId": "cardano-racers",
+      "name": "Race Slot c9e7a536",
+      "purpose": "SPEND",
+      "type": "PLUTUS",
+      "plutusVersion": 2
+    },
+    "7bcef9464f22e7c2685a1c7e50659265dc907067cf6315fb95a17d3e": {
+      "projectId": "cardano-racers",
+      "name": "Race Slot 7bcef946",
+      "purpose": "SPEND",
+      "type": "PLUTUS",
+      "plutusVersion": 2
+    },
+    "2e0c9bc5c0bd874e1b3ee4ffbc45bd8a933abb6cc20e2346eea26e84": {
+      "projectId": "cardano-racers",
+      "name": "Race Slot 2e0c9bc5",
+      "purpose": "SPEND",
+      "type": "PLUTUS",
+      "plutusVersion": 2
+    },
+    "2003d1660cf11bd0a733bc4b2ec148930d3683edf715b5dd1d99ad4f": {
+      "projectId": "cardano-racers",
+      "name": "Race Slot 2003d166",
+      "purpose": "SPEND",
+      "type": "PLUTUS",
+      "plutusVersion": 2
+    },
+    "292c0facdec3ad77c17ead436d52c6b02075a57f246f3a296a28da26": {
+      "projectId": "cardano-racers",
+      "name": "Race Slot 292c0fac",
+      "purpose": "SPEND",
+      "type": "PLUTUS",
+      "plutusVersion": 2
+    },
+    "8acf7d32507ea4d36d9c9e808ae0dd6805935c241c4665d0607ca91d": {
+      "projectId": "cardano-racers",
+      "name": "Race Slot 8acf7d32",
+      "purpose": "SPEND",
+      "type": "PLUTUS",
+      "plutusVersion": 2
+    },
+    "f5efaa993671b6274b696065fc75f4da6a80529bb79c83708376eaf2": {
+      "projectId": "cardano-racers",
+      "name": "Race Slot f5efaa99",
+      "purpose": "SPEND",
+      "type": "PLUTUS",
+      "plutusVersion": 2
+    },
+    "eba1e79b286981b8ebe7c7633fc6471b171b50cc8ed3ff39a4b83230": {
+      "projectId": "cardano-racers",
+      "name": "Race Slot eba1e79b",
+      "purpose": "SPEND",
+      "type": "PLUTUS",
+      "plutusVersion": 2
+    },
+    "7bd898dff4f3ed3bc308c328e21ffe989fc669bb69907ed72519d06d": {
+      "projectId": "cardano-racers",
+      "name": "Race Slot 7bd898df",
+      "purpose": "SPEND",
+      "type": "PLUTUS",
+      "plutusVersion": 2
+    },
+    "b141407e961591510d3432df496dd1023bb3c29676032e3f4bfcba3f": {
+      "projectId": "cardano-racers",
+      "name": "Race Slot b141407e",
+      "purpose": "SPEND",
+      "type": "PLUTUS",
+      "plutusVersion": 2
+    },
+    "6e78d2fb537e5e3c33bf20af690d0236c0c19c15127e36d314d3bbaf": {
+      "projectId": "cardano-racers",
+      "name": "Race Slot 6e78d2fb",
+      "purpose": "SPEND",
+      "type": "PLUTUS",
+      "plutusVersion": 2
+    },
+    "6b507547a08f9ba1542f77e39a085821ec6dd7a6ea0d1bc344eb25f9": {
+      "projectId": "cardano-racers",
+      "name": "Race Slot 6b507547",
+      "purpose": "SPEND",
+      "type": "PLUTUS",
+      "plutusVersion": 2
+    },
+    "c308d84ae2c41148e1c98dba85c51dee8f2c737b38f062bc1ba16afb": {
+      "projectId": "cardano-racers",
+      "name": "Race Slot c308d84a",
+      "purpose": "SPEND",
+      "type": "PLUTUS",
+      "plutusVersion": 2
+    },
+    "823a04eaa6d1bcbbeda6796ffc3c5ac661bfc5b235a153dc8ef0c787": {
+      "projectId": "cardano-racers",
+      "name": "Race Slot 823a04ea",
+      "purpose": "SPEND",
+      "type": "PLUTUS",
+      "plutusVersion": 2
+    },
+    "260b6bfa127f23c1cb3e9cd9ef256e1d4ae800ec18db1be812235b27": {
+      "projectId": "cardano-racers",
+      "name": "Race Slot 260b6bfa",
+      "purpose": "SPEND",
+      "type": "PLUTUS",
+      "plutusVersion": 2
+    },
+    "b824dd14ae7adeb64f24a4e99433675466587bedc3ba6d661ee2910a": {
+      "projectId": "cardano-racers",
+      "name": "Race Slot b824dd14",
+      "purpose": "SPEND",
+      "type": "PLUTUS",
+      "plutusVersion": 2
+    },
+    "353ad54a386f93f46a5852d6afade11eb75d92b36302af40f4694521": {
+      "projectId": "cardano-racers",
+      "name": "Race Reward",
+      "purpose": "MINT",
+      "type": "PLUTUS",
+      "plutusVersion": 2
+    },
+    "a62323c9d12f05cfa4752d54108fa391fa44490f9dd538b1a7d48de3": {
+      "projectId": "cardano-racers",
+      "name": "NITRO",
+      "purpose": "MINT",
+      "type": "PLUTUS",
+      "plutusVersion": 2
+    },
+    "1d6cff26bcab91d2061aad0bd259cbb7d76d25ced2eeaed5926a42ad": {
+      "projectId": "cardano-swaps",
+      "name": "One-Way Swap",
+      "purpose": "SPEND",
+      "type": "PLUTUS",
+      "plutusVersion": 2
+    },
+    "c4d7d117d9ebcde6db28db40837ff2b1401e9eaaa6eecea9e070e209": {
+      "projectId": "cardano-swaps",
+      "name": "One-Way Swap Beacon",
+      "purpose": "MINT",
+      "type": "PLUTUS",
+      "plutusVersion": 2
+    },
+    "2803fe6682ffa67cb967ff5a60e5cbcaee6e11150d7d8d38cc1cff2f": {
+      "projectId": "clarity",
+      "name": "Cardano Builder DAO Stake",
+      "purpose": "SPEND",
+      "type": "PLUTUS",
+      "plutusVersion": 2
+    },
+    "5b81eb9748ecf0f5142c1cf6c320577746f9a98c212632c7582e13bd": {
+      "projectId": "clarity",
+      "name": "Cardano Builder DAO Proposal",
+      "purpose": "SPEND",
+      "type": "PLUTUS",
+      "plutusVersion": 2
+    },
+    "2526139a6ce3ca4627e46afec4fd1aad71f44cdf06e01813a1c52840": {
+      "projectId": "clarity",
+      "name": "Cardano Builder DAO Stake Token",
+      "purpose": "MINT",
+      "type": "PLUTUS",
+      "plutusVersion": 2
+    },
+    "b4dff3b8714480aa99f08de3ce2ad96763e55b0e28da03d085bd4a12": {
+      "projectId": "clarity",
+      "name": "Cardano Builder DAO Round 2 Stake",
+      "purpose": "SPEND",
+      "type": "PLUTUS",
+      "plutusVersion": 2
+    },
+    "3af02bfc272fb422f6cca4177570a529e5f36915ee5078a40ed4f5c6": {
+      "projectId": "clarity",
+      "name": "Cardano Builder DAO Round 2 Proposal",
+      "purpose": "SPEND",
+      "type": "PLUTUS",
+      "plutusVersion": 2
+    },
+    "9425157406f8e98e19b2e6ad2598904d5c5f42792cd092e21be365f1": {
+      "projectId": "clarity",
+      "name": "Cardano Builder DAO Round 2 Stake Token",
+      "purpose": "MINT",
+      "type": "PLUTUS",
+      "plutusVersion": 2
+    },
+    "251f79b3e18875ad4bf8b18ffc057b45068668b74b17fc7300bba002": {
+      "projectId": "clarity",
+      "name": "Clarity DAO Stake",
+      "purpose": "SPEND",
+      "type": "PLUTUS",
+      "plutusVersion": 2
+    },
+    "08921c4b5027814381c9c680d84e9852452c8850376a2938c760e706": {
+      "projectId": "clarity",
+      "name": "Clarity DAO Proposal",
+      "purpose": "SPEND",
+      "type": "PLUTUS",
+      "plutusVersion": 2
+    },
+    "b509bae825b87a3e69d5f0b8244ef77e28ae944e882205772229e080": {
+      "projectId": "clarity",
+      "name": "Clarity DAO Stake Token",
+      "purpose": "MINT",
+      "type": "PLUTUS",
+      "plutusVersion": 2
+    },
+    "a526e8e977abd3e5ab8e455fa2b2b2b981722b95ce71dd6c44037e59": {
+      "projectId": "clarity",
+      "name": "Talos Stake",
+      "purpose": "SPEND",
+      "type": "PLUTUS",
+      "plutusVersion": 2
+    },
+    "2c476b908fa3a38f595f141c58f8faf2c6be62ec3abb3a28ee14f8b6": {
+      "projectId": "clarity",
+      "name": "Talos Proposal",
+      "purpose": "SPEND",
+      "type": "PLUTUS",
+      "plutusVersion": 2
+    },
+    "e6555416690ac087ab13ab50a750e03588d0000837e776257fdc1c11": {
+      "projectId": "clarity",
+      "name": "Talos Stake Token",
+      "purpose": "MINT",
+      "type": "PLUTUS",
+      "plutusVersion": 2
+    },
+    "e0b484e14e1ade0b9b9991005eda9caa5889e324e4ea57ef732aa6e1": {
+      "projectId": "clarity",
+      "name": "Talos Governor",
+      "purpose": "SPEND",
+      "type": "PLUTUS",
+      "plutusVersion": 2
+    },
+    "aba3344b7ee9f9cf95a81b4d8624703b35ef83ac0f0349e6841bd894": {
+      "projectId": "clarity",
+      "name": "Talos Governor State Token",
+      "purpose": "MINT",
+      "type": "PLUTUS",
+      "plutusVersion": 2
+    },
+    "8495b7d8b6570e866fe458697a69f76a7063bad5da27b492c77cd49e": {
+      "projectId": "clarity",
+      "name": "SHARDS Stake",
+      "purpose": "SPEND",
+      "type": "PLUTUS",
+      "plutusVersion": 2
+    },
+    "841790a08fb9dbedf35fa8115c0bbe72e639fdc87e844cadcb531974": {
+      "projectId": "clarity",
+      "name": "SHARDS Proposal",
+      "purpose": "SPEND",
+      "type": "PLUTUS",
+      "plutusVersion": 2
+    },
+    "890306d16794f16a33ac8ff87e0882f6835c8578b0ee72d0f590fc12": {
+      "projectId": "clarity",
+      "name": "SHARDS Stake Token",
+      "purpose": "MINT",
+      "type": "PLUTUS",
+      "plutusVersion": 2
+    },
+    "dc241a417f7094b91e761afcaae942cfe729cd5b4b1ad5b9943951ca": {
+      "projectId": "clarity",
+      "name": "SUNDAE Stake",
+      "purpose": "SPEND",
+      "type": "PLUTUS",
+      "plutusVersion": 2
+    },
+    "65591bc62ea4c0ec3ebbc6f494539c5d4e66d729804380071e1983aa": {
+      "projectId": "clarity",
+      "name": "SUNDAE Proposal",
+      "purpose": "SPEND",
+      "type": "PLUTUS",
+      "plutusVersion": 2
+    },
+    "2cfcf524408e42041f993f87dc3c0d153ad73d006e7d1021475f637f": {
+      "projectId": "clarity",
+      "name": "SUNDAE Stake Token",
+      "purpose": "MINT",
+      "type": "PLUTUS",
+      "plutusVersion": 2
+    },
+    "58404675dcd2b6b2a7f4c34f61df31cfb2c15c7f10edde444d1731c1": {
+      "projectId": "clarity",
+      "name": "SUNDAE Governor",
+      "purpose": "SPEND",
+      "type": "PLUTUS",
+      "plutusVersion": 2
+    },
+    "e936242b6c32f957ba318ba4e863c11fde28773b57e8da17c5e9355a": {
+      "projectId": "clarity",
+      "name": "SUNDAE Governor State Token",
+      "purpose": "MINT",
+      "type": "PLUTUS",
+      "plutusVersion": 2
+    },
+    "04ea363a127872366ef2d3186325a25a5cee8826ff8a79dc7c8fa671": {
+      "projectId": "djed-stable-coin",
+      "name": "Djed Order Ticket",
+      "purpose": "MINT",
+      "type": "PLUTUS",
+      "plutusVersion": 2
+    },
+    "021a32ee5621d4e94df1d9bef6baa284a7cc75ba51bb5fb804c6c471": {
+      "projectId": "djed-stable-coin",
+      "name": "Djed Order",
+      "purpose": "SPEND",
+      "type": "PLUTUS",
+      "plutusVersion": 2
+    },
+    "89829415a9cdfb32a05122b1f0c0f495b80f57b00087bb62116651e8": {
+      "projectId": "djed-stable-coin",
+      "name": "Djed Oracle Reference",
+      "purpose": "SPEND",
+      "type": "PLUTUS",
+      "plutusVersion": 2
+    },
+    "f780e15a96aa9ddeedd419404a9bb14c09a4c8deac716edeba87fe54": {
+      "projectId": "djed-stable-coin",
+      "name": "Djed Reserves Reference",
+      "purpose": "SPEND",
+      "type": "PLUTUS",
+      "plutusVersion": 2
+    },
+    "9ca79a5bacb94a66fd05710bf31af67bcfc6da5d57862354a2fd7c0e": {
+      "projectId": "empowa",
+      "name": "Collateral Redemption v1.2",
+      "purpose": "SPEND",
+      "type": "PLUTUS",
+      "plutusVersion": 3
+    },
+    "a8b19200b182a42099087f366cb7a36f5f37ac25e8fd8e04e6b147f7": {
+      "projectId": "empowa",
+      "name": "Collateral v1.2",
+      "purpose": "MINT",
+      "type": "NATIVE"
+    },
+    "bec8a3e8a837e307467a862b1c45c15ee6a708882ed14df95b3da319": {
+      "projectId": "empowa",
+      "name": "Collateral Redemption v1.5",
+      "purpose": "SPEND",
+      "type": "PLUTUS",
+      "plutusVersion": 3
+    },
+    "feabfd242cdef021b1b8b4391b85aa286779c09d7834e98f49250d52": {
+      "projectId": "empowa",
+      "name": "Collateral v1.5",
+      "purpose": "MINT",
+      "type": "NATIVE"
+    },
+    "66994f43c47764fc3fdedec722c9b00b6fad18c6ebe7d6829d8a53bb": {
+      "projectId": "fluid-tokens",
+      "name": "Lending Pool (V2)",
+      "purpose": "SPEND",
+      "type": "PLUTUS",
+      "plutusVersion": 2
+    },
+    "feaa5db64fbf8e2ec9d9913af3ceac45139ae0ca608966412eadb4f1": {
+      "projectId": "fluid-tokens",
+      "name": "Loan (V2)",
+      "purpose": "SPEND",
+      "type": "PLUTUS",
+      "plutusVersion": 2
+    },
+    "e1cc6498cdaa972c3dc7b374b6b7cc5e05fb0fe4955a4dd380e4ff0d": {
+      "projectId": "fluid-tokens",
+      "name": "Bond (V2)",
+      "purpose": "MINT",
+      "type": "PLUTUS",
+      "plutusVersion": 2
+    },
+    "6cbe83f55737c61f654d5e8f7a0c04fb6e208e76aaa0a7dc4519d36e": {
+      "projectId": "fluid-tokens",
+      "name": "Loan Token (V2)",
+      "purpose": "MINT",
+      "type": "PLUTUS",
+      "plutusVersion": 2
+    },
+    "235b32040fe1177c03b1d34febc470440c6eaaa2228a9c1b0e375200": {
+      "projectId": "fluid-tokens",
+      "name": "Lending Parameters (V3)",
+      "purpose": "SPEND",
+      "type": "PLUTUS",
+      "plutusVersion": 3
+    },
+    "fb6ae2027358b4a0b62710eb95102d87fa13f66ecf55d8943699c492": {
+      "projectId": "fluid-tokens",
+      "name": "Lender Manager Parameters (V3)",
+      "purpose": "SPEND",
+      "type": "PLUTUS",
+      "plutusVersion": 3
+    },
+    "219832152b2c489358f4c02a1818d312a851b1f55774ae881e33a907": {
+      "projectId": "fluid-tokens",
+      "name": "Pool Parameters (V3)",
+      "purpose": "SPEND",
+      "type": "PLUTUS",
+      "plutusVersion": 3
+    },
+    "bcd713bb7858d4b08738bed90ee7068d8f9b38d02e0cae0b45ac7a9b": {
+      "projectId": "fluid-tokens",
+      "name": "Bond Policy (V3)",
+      "purpose": "MINT",
+      "type": "PLUTUS",
+      "plutusVersion": 3
+    },
+    "eadc69a5d2d1357acc9b9d49ec5390fcdf6e080c7a40139917223dcb": {
+      "projectId": "fluid-tokens",
+      "name": "Bond Policy (V3, second deployment)",
+      "purpose": "MINT",
+      "type": "PLUTUS",
+      "plutusVersion": 3
+    },
+    "30f1095a8a2acb68bb0ffa193e18e004b6dd3e12b5d9c2375a1d5c41": {
+      "projectId": "fluid-tokens",
+      "name": "Loan Policy (V3)",
+      "purpose": "MINT",
+      "type": "PLUTUS",
+      "plutusVersion": 3
+    },
+    "befbcb19919ff8ce5323d123c835da8e7653a098ad482271a72b72f2": {
+      "projectId": "fluid-tokens",
+      "name": "Pool Policy (V3)",
+      "purpose": "MINT",
+      "type": "PLUTUS",
+      "plutusVersion": 3
+    },
+    "bae773ecdbabb746d2dcd7d1630a5761180b19766803b8a65fa52901": {
+      "projectId": "fluid-tokens",
+      "name": "FLDT Lock",
+      "purpose": "MINT",
+      "type": "PLUTUS",
+      "plutusVersion": 3
+    },
+    "f0e403df77b2bfee7c0799ef927b3763165033cbe38bddc802934883": {
+      "projectId": "fluid-tokens",
+      "name": "FLDT Lock Parameters",
+      "purpose": "SPEND",
+      "type": "PLUTUS",
+      "plutusVersion": 3
+    },
+    "f9724c47299e745cb4f50f9d36cbbadcdf87e015a9d99d927dc4e866": {
+      "projectId": "fluid-tokens",
+      "name": "FLDT Lock Spending Validator",
+      "purpose": "SPEND",
+      "type": "PLUTUS",
+      "plutusVersion": 3
+    },
+    "642c1f7bf79ca48c0f97239fcb2f3b42b92f2548184ab394e1e1e503": {
+      "projectId": "genius-yield",
+      "name": "DEX Order NFT Policy v1.1",
+      "purpose": "MINT",
+      "type": "PLUTUS",
+      "plutusVersion": 2
+    },
+    "d908e832bb71ce3c602db1acc68aee56124a4680285bb15a66c8c5b8": {
+      "projectId": "gold-mine-arcade",
+      "name": "Digital Silver Rewards",
+      "purpose": "SPEND",
+      "type": "PLUTUS",
+      "plutusVersion": 3
+    },
+    "ba226514c83d54bb29ea69834e242b5afa1109ca1696a987d4fbdfe3": {
+      "projectId": "hosky",
+      "name": "HOSKYmoji Metadata",
+      "purpose": "SPEND",
+      "type": "PLUTUS",
+      "plutusVersion": 2
+    },
+    "7a958528c82ef36d65f5f19d3fff0ceea416952c89f07035a1b94e03": {
+      "projectId": "hosky",
+      "name": "HOSKYmoji",
+      "purpose": "MINT",
+      "type": "PLUTUS",
+      "plutusVersion": 2
+    },
+    "1b0c774e56c2513dd729727b8a6297b662090a77a1714cf137176445": {
+      "projectId": "hosky",
+      "name": "HOSKY Handle Backgrounds",
+      "purpose": "MINT",
+      "type": "PLUTUS",
+      "plutusVersion": 2
+    },
+    "9b31f12230539182918d37de79f5b577937711bc52d8b8d65af56c08": {
+      "projectId": "hosky",
+      "name": "HOSKY Handle Background Metadata",
+      "purpose": "SPEND",
+      "type": "PLUTUS",
+      "plutusVersion": 2
+    },
+    "a952a57ef2f06280de53cc41580e7de2f4ba0dde83eec2a8d68bf7d8": {
+      "projectId": "house-of-titans",
+      "name": "TITAN Stake",
+      "purpose": "MINT",
+      "type": "PLUTUS",
+      "plutusVersion": 3
+    },
+    "198562a60f773627f7f9ad47d0baa2b811088c44c86afb15e064a783": {
+      "projectId": "house-of-titans",
+      "name": "TITAN Configuration",
+      "purpose": "SPEND",
+      "type": "PLUTUS",
+      "plutusVersion": 3
+    },
+    "112996eb011f20eacc28ded86cde177a53ed22264e0131199c983a7e": {
+      "projectId": "indigo-protocol",
+      "name": "INDY staking (v3)",
+      "purpose": "SPEND",
+      "type": "PLUTUS",
+      "plutusVersion": 3
+    },
+    "1c53ed6f616687b340ac83072ec65a9787583c01d6bae0314e1d61d0": {
+      "projectId": "indigo-protocol",
+      "name": "Stability Pool (v4)",
+      "purpose": "SPEND",
+      "type": "PLUTUS",
+      "plutusVersion": 3
+    },
+    "578db3783ea967554812e837040e25fbd376ee61d24c024ccdc4c863": {
+      "projectId": "indigo-protocol",
+      "name": "Governance (v3)",
+      "purpose": "SPEND",
+      "type": "PLUTUS",
+      "plutusVersion": 2
+    },
+    "0b26e6c1a098434684f1028561705194b456ebbc8bd7e3e0e070a885": {
+      "projectId": "indigo-protocol",
+      "name": "Poll Manager (v3)",
+      "purpose": "SPEND",
+      "type": "PLUTUS",
+      "plutusVersion": 2
+    },
+    "2b54b48d17c9689751d7c57d92b3daca98b28bf0b065dd4d49daa0c8": {
+      "projectId": "indigo-protocol",
+      "name": "Poll Shard (v3)",
+      "purpose": "SPEND",
+      "type": "PLUTUS",
+      "plutusVersion": 2
+    },
+    "814dc78cc5e5076ecffee9a2a0d9e0502531cc5d3f93de90b01c5a03": {
+      "projectId": "indigo-protocol",
+      "name": "Poll Shard (v4)",
+      "purpose": "SPEND",
+      "type": "PLUTUS",
+      "plutusVersion": 3
+    },
+    "e0612a2268eab843de10df4d02aaeafbc915b537dfe6ce1fc6e8d323": {
+      "projectId": "indigo-protocol",
+      "name": "Upgrade (v3)",
+      "purpose": "SPEND",
+      "type": "PLUTUS",
+      "plutusVersion": 2
+    },
+    "46ffe1d162ef5c1c4d4c0b92eb410e8148c59c547952ebac39622abd": {
+      "projectId": "indigo-protocol",
+      "name": "Treasury (v4)",
+      "purpose": "SPEND",
+      "type": "PLUTUS",
+      "plutusVersion": 3
+    },
+    "d5c1360584a962b43f6acd8a511e23d28896deb9c45a218db3bc857c": {
+      "projectId": "indigo-protocol",
+      "name": "Order Book (v2)",
+      "purpose": "SPEND",
+      "type": "PLUTUS",
+      "plutusVersion": 3
+    },
+    "a9c613a0e6f6bef5a4f6b1d15f8bdd5b1105fede0a3c380d1a920028": {
+      "projectId": "indigo-protocol",
+      "name": "iAsset Registry (v1)",
+      "purpose": "SPEND",
+      "type": "PLUTUS",
+      "plutusVersion": 3
+    },
+    "fba91f46fc289ad8abe08d07488d8bb5a2c15c41d6903ce70b0ded94": {
+      "projectId": "jpgstore",
+      "name": "Lending Loan",
+      "purpose": "SPEND",
+      "type": "PLUTUS",
+      "plutusVersion": 2
+    },
+    "d064690601080228f9cbd54ca70a1590e9498c913b9fc7cbd845e888": {
+      "projectId": "jpgstore",
+      "name": "Lending Pool",
+      "purpose": "SPEND",
+      "type": "PLUTUS",
+      "plutusVersion": 2
+    },
+    "ec291a303b834997b9e4d9d5d661f9dcc1677967cd7893dc4c0d0cc5": {
+      "projectId": "jpgstore",
+      "name": "Lending Configuration",
+      "purpose": "SPEND",
+      "type": "PLUTUS",
+      "plutusVersion": 2
+    },
+    "77019d836d9a5f1e1225ad0ea8262f99c14c89ae74a750bce29cee93": {
+      "projectId": "jpgstore",
+      "name": "Lending ID Token",
+      "purpose": "MINT",
+      "type": "PLUTUS",
+      "plutusVersion": 2
+    },
+    "18365be718cac00afdaf21be4c659b239a2e733bd0b1aa37bd496d4d": {
+      "projectId": "mars-birds",
+      "name": "MarsBirds and Martian Spawn",
+      "purpose": "SPEND",
+      "type": "PLUTUS",
+      "plutusVersion": 3
+    },
+    "ceab0fcc26cdd9865462847e29cf3699e49ff280f3d786d62d7dbd4a": {
+      "projectId": "mars-birds",
+      "name": "Martian Spawn Redemption",
+      "purpose": "SPEND",
+      "type": "PLUTUS",
+      "plutusVersion": 3
+    },
+    "f5808c2c990d86da54bfc97d89cee6efa20cd8461616359478d96b4c": {
+      "projectId": "minswap",
+      "name": "V2 Authen Minting Policy",
+      "purpose": "MINT",
+      "type": "PLUTUS",
+      "plutusVersion": 2
+    },
+    "7bc5fbd41a95f561be84369631e0e35895efb0b73e0a7480bb9ed730": {
+      "projectId": "minswap",
+      "name": "V2 Factory Contract",
+      "purpose": "SPEND",
+      "type": "PLUTUS",
+      "plutusVersion": 2
+    },
+    "573b65398eaca109dddb1ca17454fff6cc3aea51a6a9543464e5cc5e": {
+      "projectId": "minswap",
+      "name": "IDO Order",
+      "purpose": "SPEND",
+      "type": "PLUTUS",
+      "plutusVersion": 2
+    },
+    "3d4542ae47d8289b9c262e085dcdb0329a88832f47760d852ec97587": {
+      "projectId": "minswap",
+      "name": "CIP-68 Metadata Management",
+      "purpose": "SPEND",
+      "type": "PLUTUS",
+      "plutusVersion": 2
+    },
+    "9fb4b54c367463bd3da3d2e8aa9357133ef7b489adb1cf9cb2e8dd70": {
+      "projectId": "minswap",
+      "name": "Stable Order (iBTC)",
+      "purpose": "SPEND",
+      "type": "PLUTUS",
+      "plutusVersion": 2
+    },
+    "2c3a242850258ed3ebf501bb9515a159370de774a86fa70e27f24075": {
+      "projectId": "minswap",
+      "name": "Stable Order (iETH)",
+      "purpose": "SPEND",
+      "type": "PLUTUS",
+      "plutusVersion": 2
+    },
+    "baef35198c17567a43cf11a5d049b83f664241b35a666f5988f08092": {
+      "projectId": "minswap",
+      "name": "Stable Order (SOL)",
+      "purpose": "SPEND",
+      "type": "PLUTUS",
+      "plutusVersion": 2
+    },
+    "01dbf30889e419e67f38dde1cc0c265da01d83c42f868128a87376b6": {
+      "projectId": "minswap",
+      "name": "Stable Order (USDT)",
+      "purpose": "SPEND",
+      "type": "PLUTUS",
+      "plutusVersion": 2
+    },
+    "26b36801f09d9c9e162579fb0c415587920dd9f155194b6444c1fa4a": {
+      "projectId": "ouros",
+      "name": "Ouros Creatures",
+      "purpose": "MINT",
+      "type": "PLUTUS",
+      "plutusVersion": 3
+    },
+    "e0c05dc67f2c969f3f0536433cd735e452d2305c46f2511e107da6ed": {
+      "projectId": "ouros",
+      "name": "Creature Metadata",
+      "purpose": "SPEND",
+      "type": "NATIVE"
+    },
+    "219ad85cb7cb300f3d315e5b8469de05ae79e8135c318d1d0d0de690": {
+      "projectId": "palm-economy",
+      "name": "Staking Proxy Guard",
+      "purpose": "MINT",
+      "type": "PLUTUS",
+      "plutusVersion": 3
+    },
+    "63f947b8d9535bc4e4ce6919e3dc056547e8d30ada12f29aa5f826b8": {
+      "projectId": "snekfun",
+      "name": "Curve NFT Policy",
+      "purpose": "MINT",
+      "type": "PLUTUS",
+      "plutusVersion": 2
+    },
+    "fceb645fdc06550d62065bc0f95318e8dcd71e6a8c13c05f313b246d": {
+      "projectId": "spectrum-finance",
+      "name": "Pool V3 Liquidity Order",
+      "purpose": "SPEND",
+      "type": "PLUTUS",
+      "plutusVersion": 2
+    },
+    "c5283689ea30e0920c50adf77345b5809c05c962cc111e0f1d2dbedb": {
+      "projectId": "splash",
+      "name": "Balance Pool Contract",
+      "purpose": "SPEND",
+      "type": "PLUTUS",
+      "plutusVersion": 2
+    },
+    "3d2ee5dd3631371834ce402c552e570652ed560a41d5b2d355b34433": {
+      "projectId": "the-chosen-dux",
+      "name": "DUX Rewards",
+      "purpose": "SPEND",
+      "type": "PLUTUS",
+      "plutusVersion": 3
+    },
+    "18f115e00c031bd917d395aca721a3e2346c59f576e37402b38b563b": {
+      "projectId": "vy-finance",
+      "name": "Vault TOKEN-1000046",
+      "purpose": "SPEND",
+      "type": "PLUTUS",
+      "plutusVersion": 1
+    },
+    "0eb8f8ca83e684b7c92cb6b8d2886ca744cfc8ce3b4622dc21d37bf3": {
+      "projectId": "vy-finance",
+      "name": "Vault TOKEN-1000046 Token",
+      "purpose": "MINT",
+      "type": "PLUTUS",
+      "plutusVersion": 1
+    },
+    "3b014432f045df1a2a68ccc4c4540809206a327ed9e69a4fe46d4475": {
+      "projectId": "vy-finance",
+      "name": "Vault TOKEN-1000047",
+      "purpose": "SPEND",
+      "type": "PLUTUS",
+      "plutusVersion": 1
+    },
+    "842bff521e286a7e512bb9cba2516ea43cd6b4ec38743592702247cc": {
+      "projectId": "vy-finance",
+      "name": "Vault TOKEN-1000047 Token",
+      "purpose": "MINT",
+      "type": "PLUTUS",
+      "plutusVersion": 1
+    },
+    "c310b53092aa87cb9695ec1a34af569a48a58ad6a22be506a5b028bb": {
+      "projectId": "vy-finance",
+      "name": "Vault TOKEN-1000049",
+      "purpose": "SPEND",
+      "type": "PLUTUS",
+      "plutusVersion": 1
+    },
+    "daa2ec2088168b4507ba1b5de63ff202b60c6b0bb8aef5450a34d263": {
+      "projectId": "vy-finance",
+      "name": "Vault TOKEN-1000049 Token",
+      "purpose": "MINT",
+      "type": "PLUTUS",
+      "plutusVersion": 1
+    },
+    "80fecbc67c634e8a63b0207c4b7a482e3cacbd1da67f1bc31dd7d95f": {
+      "projectId": "vy-finance",
+      "name": "Vault TOKEN-1000051",
+      "purpose": "SPEND",
+      "type": "PLUTUS",
+      "plutusVersion": 1
+    },
+    "82c7bbdbf67c1182eff01dba210a26c5b1ae5d69c9ef4f63cc971fc6": {
+      "projectId": "vy-finance",
+      "name": "Vault TOKEN-1000051 Token",
+      "purpose": "MINT",
+      "type": "PLUTUS",
+      "plutusVersion": 1
+    },
+    "b2cd08015c6f87bdc5d00e87e146e3a74f9e0dc2e9d28b041210ce89": {
+      "projectId": "vy-finance",
+      "name": "Vault TOKEN-1000052",
+      "purpose": "SPEND",
+      "type": "PLUTUS",
+      "plutusVersion": 1
+    },
+    "acec189ec2913372a813a727191fcd72316bd63bf46d0602c598f200": {
+      "projectId": "vy-finance",
+      "name": "Vault TOKEN-1000052 Token",
+      "purpose": "MINT",
+      "type": "PLUTUS",
+      "plutusVersion": 1
+    },
+    "6f08f54a8783394ddbf278d44cb37cff23402538a347436dcbd6474c": {
+      "projectId": "vy-finance",
+      "name": "Vault TOKEN-1000053",
+      "purpose": "SPEND",
+      "type": "PLUTUS",
+      "plutusVersion": 1
+    },
+    "62c7123fe367f843e8a40e59073303d33cba575898c1bbc2600b2dd6": {
+      "projectId": "vy-finance",
+      "name": "Vault TOKEN-1000053 Token",
+      "purpose": "MINT",
+      "type": "PLUTUS",
+      "plutusVersion": 1
+    },
+    "bdd585e55991095cf7004934212f9c2cb0ea480f138d1afc84d841f5": {
+      "projectId": "vy-finance",
+      "name": "Vault TOKEN-1000054",
+      "purpose": "SPEND",
+      "type": "PLUTUS",
+      "plutusVersion": 1
+    },
+    "3c0a75704f8e234edd90414f4779b4353f1b0e755386bbb953889bd5": {
+      "projectId": "vy-finance",
+      "name": "Vault TOKEN-1000054 Token",
+      "purpose": "MINT",
+      "type": "PLUTUS",
+      "plutusVersion": 1
+    },
+    "d54ce8d9ec974cd27c463d978d6db95af22b8d564153e8daf823fe63": {
+      "projectId": "vy-finance",
+      "name": "Vault TOKEN-1000055",
+      "purpose": "SPEND",
+      "type": "PLUTUS",
+      "plutusVersion": 1
+    },
+    "5effa09269c54629bd9c066e25a707ac2a62d5c036b1f7a21af476ce": {
+      "projectId": "vy-finance",
+      "name": "Vault TOKEN-1000055 Token",
+      "purpose": "MINT",
+      "type": "PLUTUS",
+      "plutusVersion": 1
+    },
+    "aa6c2c22b57d29eeb918dc83a0968d0951474f355916ab26b718a3e3": {
+      "projectId": "vy-finance",
+      "name": "Vault NFT-1000040",
+      "purpose": "SPEND",
+      "type": "PLUTUS",
+      "plutusVersion": 1
+    },
+    "59f015ec7698514a3e163434f5cbcdfb09c84f1cab658fa250254b2b": {
+      "projectId": "vy-finance",
+      "name": "Vault NFT-1000040 Token",
+      "purpose": "MINT",
+      "type": "PLUTUS",
+      "plutusVersion": 1
+    },
+    "43b5081de3a2abc9628b43848b44a44815a387485aaf6e022e00510d": {
+      "projectId": "vy-finance",
+      "name": "SafeSwap Order",
+      "purpose": "SPEND",
+      "type": "PLUTUS",
+      "plutusVersion": 3
+    },
+    "3a135f776ad3c54b016bf6f7af79e99a1294be7149557be754fc3fcf": {
+      "projectId": "vy-finance",
+      "name": "SafeSwap Order Reference",
+      "purpose": "SPEND",
+      "type": "PLUTUS",
+      "plutusVersion": 3
+    },
+    "c01033ac836144b683f9648cbf2bd2e46f3da31994afe34d41b144da": {
+      "projectId": "vy-finance",
+      "name": "Vault TOKEN-1000043",
+      "purpose": "SPEND",
+      "type": "PLUTUS",
+      "plutusVersion": 1
+    },
+    "c2604e3b8c81a048ca427437552d659055be82d157ff8190a64030b5": {
+      "projectId": "vy-finance",
+      "name": "Vault TOKEN-1000043 Token",
+      "purpose": "MINT",
+      "type": "PLUTUS",
+      "plutusVersion": 1
+    },
+    "1e562cc62975d2b9ffe6cb0cce85a020d19152555b850f5959668fda": {
+      "projectId": "vy-finance",
+      "name": "Vault TOKEN-1000045",
+      "purpose": "SPEND",
+      "type": "PLUTUS",
+      "plutusVersion": 1
+    },
+    "14fb0ed7dc31c9d92f588d3ea071e12ec6a23b80c5f54614bf58ddd0": {
+      "projectId": "vy-finance",
+      "name": "Vault NFT-1000038",
+      "purpose": "SPEND",
+      "type": "PLUTUS",
+      "plutusVersion": 1
+    },
+    "c57b588ebda735d49008d47afde48198ec37062d6ceb758803515013": {
+      "projectId": "wingriders",
+      "name": "V2: Factory",
+      "purpose": "SPEND",
+      "type": "PLUTUS",
+      "plutusVersion": 2
+    },
+    "6fdc63a1d71dc2c65502b79baae7fb543185702b12c3c5fb639ed737": {
+      "projectId": "wingriders",
+      "name": "V2: Pool Validity Minting Policy",
+      "purpose": "MINT",
+      "type": "PLUTUS",
+      "plutusVersion": 2
+    },
+    "d35d601b992cd682f20827a0e2b3816c75d205ca909ac461dd38013b": {
+      "projectId": "wingriders",
+      "name": "Pool Interaction",
+      "purpose": "SPEND",
+      "type": "PLUTUS",
+      "plutusVersion": 2
     }
   },
   "projects": {
@@ -18480,6 +19596,95 @@
       "label": "RealFi",
       "category": "STABLECOIN",
       "link": "https://realfi.co"
+    },
+    "asteria": {
+      "label": "Asteria",
+      "category": "GAMING",
+      "subCategory": "UNKNOWN",
+      "link": "https://asteria.txpipe.io/"
+    },
+    "atlas-de-fi": {
+      "label": "Atlas DeFi",
+      "category": "DEFI",
+      "subCategory": "STAKING",
+      "link": "https://atlas-defi.com/"
+    },
+    "atrium": {
+      "label": "Atrium",
+      "category": "DEFI",
+      "subCategory": "STAKING",
+      "link": "https://atrium.io/"
+    },
+    "cardano-racers": {
+      "label": "Cardano Racers",
+      "category": "GAMING",
+      "subCategory": "UNKNOWN",
+      "link": "https://www.cardanoracers.com/"
+    },
+    "cardano-swaps": {
+      "label": "Cardano Swaps",
+      "category": "DEFI",
+      "subCategory": "DEX",
+      "link": "https://github.com/fallen-icarus/cardano-swaps"
+    },
+    "clarity": {
+      "label": "Clarity",
+      "category": "COMMUNITY",
+      "subCategory": "UNKNOWN",
+      "link": "https://clarity.vote/"
+    },
+    "empowa": {
+      "label": "Empowa",
+      "category": "DEFI",
+      "subCategory": "UNKNOWN",
+      "link": "https://empowa.io/"
+    },
+    "gold-mine-arcade": {
+      "label": "GoldMine Arcade",
+      "category": "GAMING",
+      "subCategory": "UNKNOWN"
+    },
+    "hosky": {
+      "label": "HOSKY",
+      "category": "COLLECTION",
+      "subCategory": "NFT",
+      "link": "https://hosky.io/"
+    },
+    "house-of-titans": {
+      "label": "House of Titans",
+      "category": "DEFI",
+      "subCategory": "STAKING",
+      "link": "https://houseoftitans.io/"
+    },
+    "mars-birds": {
+      "label": "MarsBirds",
+      "category": "COLLECTION",
+      "subCategory": "NFT",
+      "link": "https://www.marsbirds.com/"
+    },
+    "ouros": {
+      "label": "Ouros",
+      "category": "GAMING",
+      "subCategory": "UNKNOWN",
+      "link": "https://ouros.club/"
+    },
+    "palm-economy": {
+      "label": "PALM Economy",
+      "category": "DEFI",
+      "subCategory": "STAKING",
+      "link": "https://palmeconomy.io/"
+    },
+    "snekfun": {
+      "label": "snek.fun",
+      "category": "DEFI",
+      "subCategory": "LAUNCHPAD",
+      "link": "https://snek.fun/"
+    },
+    "the-chosen-dux": {
+      "label": "The Chosen Dux",
+      "category": "COMMUNITY",
+      "subCategory": "UNKNOWN",
+      "link": "https://www.thechosendux.io/"
     }
   }
 }

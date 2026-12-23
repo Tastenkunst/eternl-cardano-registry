@@ -1,0 +1,24 @@
+{
+  "label": "Ouros",
+  "category": "GAMING",
+  "subCategory": "UNKNOWN",
+  "summary": "Collectible creatures raised through Cardano transactions.",
+  "link": {
+    "website": "https://ouros.club/"
+  },
+  "scripts": [
+    {
+      "name": "Ouros Creatures",
+      "scriptHash": "26b36801f09d9c9e162579fb0c415587920dd9f155194b6444c1fa4a",
+      "purpose": "MINT",
+      "type": "PLUTUS",
+      "plutusVersion": 3
+    },
+    {
+      "name": "Creature Metadata",
+      "scriptHash": "e0c05dc67f2c969f3f0536433cd735e452d2305c46f2511e107da6ed",
+      "purpose": "SPEND",
+      "type": "NATIVE"
+    }
+  ]
+}

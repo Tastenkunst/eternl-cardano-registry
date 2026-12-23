@@ -46,7 +46,21 @@
     { "name": "Lender Manager Liquidate Pay In Advance And Compound", "scriptHash": "00e38efa912fa4e6906c9e8550c34ef15aaf7074973c1445642a0be4", "purpose": "WITHDRAW", "type": "PLUTUS", "plutusVersion": 3 },
     { "name": "Lender Manager Liquidate And Convert", "scriptHash": "cbf3e8c5a42e6d0f505540d5aa2104b7e29a9c3a7ade581df74ba774", "purpose": "WITHDRAW", "type": "PLUTUS", "plutusVersion": 3 },
     { "name": "Asset Manager", "scriptHash": "addd060da203f54e8ffc8a5d363094bc5e63d85734fe9d2869614d79", "purpose": "WITHDRAW", "type": "PLUTUS", "plutusVersion": 3 },
-    { "name": "Locked Borrower Manager", "scriptHash": "9ca7053025f9a9b921b0eb23e1e49ea0a9153454efa64a49c2a1d39a", "purpose": "WITHDRAW", "type": "PLUTUS", "plutusVersion": 3 }
+    { "name": "Locked Borrower Manager", "scriptHash": "9ca7053025f9a9b921b0eb23e1e49ea0a9153454efa64a49c2a1d39a", "purpose": "WITHDRAW", "type": "PLUTUS", "plutusVersion": 3 },
+    { "name": "Lending Pool (V2)", "scriptHash": "66994f43c47764fc3fdedec722c9b00b6fad18c6ebe7d6829d8a53bb", "purpose": "SPEND", "type": "PLUTUS", "plutusVersion": 2 },
+    { "name": "Loan (V2)", "scriptHash": "feaa5db64fbf8e2ec9d9913af3ceac45139ae0ca608966412eadb4f1", "purpose": "SPEND", "type": "PLUTUS", "plutusVersion": 2 },
+    { "name": "Bond (V2)", "scriptHash": "e1cc6498cdaa972c3dc7b374b6b7cc5e05fb0fe4955a4dd380e4ff0d", "purpose": "MINT", "type": "PLUTUS", "plutusVersion": 2 },
+    { "name": "Loan Token (V2)", "scriptHash": "6cbe83f55737c61f654d5e8f7a0c04fb6e208e76aaa0a7dc4519d36e", "purpose": "MINT", "type": "PLUTUS", "plutusVersion": 2 },
+    { "name": "Lending Parameters (V3)", "scriptHash": "235b32040fe1177c03b1d34febc470440c6eaaa2228a9c1b0e375200", "purpose": "SPEND", "type": "PLUTUS", "plutusVersion": 3 },
+    { "name": "Lender Manager Parameters (V3)", "scriptHash": "fb6ae2027358b4a0b62710eb95102d87fa13f66ecf55d8943699c492", "purpose": "SPEND", "type": "PLUTUS", "plutusVersion": 3 },
+    { "name": "Pool Parameters (V3)", "scriptHash": "219832152b2c489358f4c02a1818d312a851b1f55774ae881e33a907", "purpose": "SPEND", "type": "PLUTUS", "plutusVersion": 3 },
+    { "name": "Bond Policy (V3)", "scriptHash": "bcd713bb7858d4b08738bed90ee7068d8f9b38d02e0cae0b45ac7a9b", "purpose": "MINT", "type": "PLUTUS", "plutusVersion": 3 },
+    { "name": "Bond Policy (V3, second deployment)", "scriptHash": "eadc69a5d2d1357acc9b9d49ec5390fcdf6e080c7a40139917223dcb", "purpose": "MINT", "type": "PLUTUS", "plutusVersion": 3 },
+    { "name": "Loan Policy (V3)", "scriptHash": "30f1095a8a2acb68bb0ffa193e18e004b6dd3e12b5d9c2375a1d5c41", "purpose": "MINT", "type": "PLUTUS", "plutusVersion": 3 },
+    { "name": "Pool Policy (V3)", "scriptHash": "befbcb19919ff8ce5323d123c835da8e7653a098ad482271a72b72f2", "purpose": "MINT", "type": "PLUTUS", "plutusVersion": 3 },
+    { "name": "FLDT Lock", "scriptHash": "bae773ecdbabb746d2dcd7d1630a5761180b19766803b8a65fa52901", "purpose": "MINT", "type": "PLUTUS", "plutusVersion": 3 },
+    { "name": "FLDT Lock Parameters", "scriptHash": "f0e403df77b2bfee7c0799ef927b3763165033cbe38bddc802934883", "purpose": "SPEND", "type": "PLUTUS", "plutusVersion": 3 },
+    { "name": "FLDT Lock Spending Validator", "scriptHash": "f9724c47299e745cb4f50f9d36cbbadcdf87e015a9d99d927dc4e866", "purpose": "SPEND", "type": "PLUTUS", "plutusVersion": 3 }
   ],
   "scriptMappings": {
     "names": {

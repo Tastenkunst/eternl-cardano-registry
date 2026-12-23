@@ -15,6 +15,12 @@
     "forum": "https://help.jpg.store/en/",
     "website": "https://www.jpg.store"
   },
+  "scripts": [
+    { "name": "Lending Loan", "scriptHash": "fba91f46fc289ad8abe08d07488d8bb5a2c15c41d6903ce70b0ded94", "purpose": "SPEND", "type": "PLUTUS", "plutusVersion": 2 },
+    { "name": "Lending Pool", "scriptHash": "d064690601080228f9cbd54ca70a1590e9498c913b9fc7cbd845e888", "purpose": "SPEND", "type": "PLUTUS", "plutusVersion": 2 },
+    { "name": "Lending Configuration", "scriptHash": "ec291a303b834997b9e4d9d5d661f9dcc1677967cd7893dc4c0d0cc5", "purpose": "SPEND", "type": "PLUTUS", "plutusVersion": 2 },
+    { "name": "Lending ID Token", "scriptHash": "77019d836d9a5f1e1225ad0ea8262f99c14c89ae74a750bce29cee93", "purpose": "MINT", "type": "PLUTUS", "plutusVersion": 2 }
+  ],
   "scriptMappings": {
     "names": {
       "BuySell": "BuySell",

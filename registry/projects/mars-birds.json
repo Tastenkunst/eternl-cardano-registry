@@ -1,0 +1,25 @@
+{
+  "label": "MarsBirds",
+  "category": "COLLECTION",
+  "subCategory": "NFT",
+  "summary": "MarsBirds and Martian Spawn collectibles.",
+  "link": {
+    "website": "https://www.marsbirds.com/"
+  },
+  "scripts": [
+    {
+      "name": "MarsBirds and Martian Spawn",
+      "scriptHash": "18365be718cac00afdaf21be4c659b239a2e733bd0b1aa37bd496d4d",
+      "purpose": "SPEND",
+      "type": "PLUTUS",
+      "plutusVersion": 3
+    },
+    {
+      "name": "Martian Spawn Redemption",
+      "scriptHash": "ceab0fcc26cdd9865462847e29cf3699e49ff280f3d786d62d7dbd4a",
+      "purpose": "SPEND",
+      "type": "PLUTUS",
+      "plutusVersion": 3
+    }
+  ]
+}

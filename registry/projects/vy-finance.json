@@ -13,7 +13,31 @@
     "website": "https://www.vyfi.io"
   },
   "scripts": [
-    { "name": "Vault Stake (V3)", "scriptHash": "f629c0add9391bf7940cf35f3ac8705afb1d698b0c8118fb1a4e1b5b", "purpose": "SPEND", "type": "PLUTUS", "plutusVersion": 3 }
+    { "name": "Vault Stake (V3)", "scriptHash": "f629c0add9391bf7940cf35f3ac8705afb1d698b0c8118fb1a4e1b5b", "purpose": "SPEND", "type": "PLUTUS", "plutusVersion": 3 },
+    { "name": "Vault TOKEN-1000046", "scriptHash": "18f115e00c031bd917d395aca721a3e2346c59f576e37402b38b563b", "purpose": "SPEND", "type": "PLUTUS", "plutusVersion": 1 },
+    { "name": "Vault TOKEN-1000046 Token", "scriptHash": "0eb8f8ca83e684b7c92cb6b8d2886ca744cfc8ce3b4622dc21d37bf3", "purpose": "MINT", "type": "PLUTUS", "plutusVersion": 1 },
+    { "name": "Vault TOKEN-1000047", "scriptHash": "3b014432f045df1a2a68ccc4c4540809206a327ed9e69a4fe46d4475", "purpose": "SPEND", "type": "PLUTUS", "plutusVersion": 1 },
+    { "name": "Vault TOKEN-1000047 Token", "scriptHash": "842bff521e286a7e512bb9cba2516ea43cd6b4ec38743592702247cc", "purpose": "MINT", "type": "PLUTUS", "plutusVersion": 1 },
+    { "name": "Vault TOKEN-1000049", "scriptHash": "c310b53092aa87cb9695ec1a34af569a48a58ad6a22be506a5b028bb", "purpose": "SPEND", "type": "PLUTUS", "plutusVersion": 1 },
+    { "name": "Vault TOKEN-1000049 Token", "scriptHash": "daa2ec2088168b4507ba1b5de63ff202b60c6b0bb8aef5450a34d263", "purpose": "MINT", "type": "PLUTUS", "plutusVersion": 1 },
+    { "name": "Vault TOKEN-1000051", "scriptHash": "80fecbc67c634e8a63b0207c4b7a482e3cacbd1da67f1bc31dd7d95f", "purpose": "SPEND", "type": "PLUTUS", "plutusVersion": 1 },
+    { "name": "Vault TOKEN-1000051 Token", "scriptHash": "82c7bbdbf67c1182eff01dba210a26c5b1ae5d69c9ef4f63cc971fc6", "purpose": "MINT", "type": "PLUTUS", "plutusVersion": 1 },
+    { "name": "Vault TOKEN-1000052", "scriptHash": "b2cd08015c6f87bdc5d00e87e146e3a74f9e0dc2e9d28b041210ce89", "purpose": "SPEND", "type": "PLUTUS", "plutusVersion": 1 },
+    { "name": "Vault TOKEN-1000052 Token", "scriptHash": "acec189ec2913372a813a727191fcd72316bd63bf46d0602c598f200", "purpose": "MINT", "type": "PLUTUS", "plutusVersion": 1 },
+    { "name": "Vault TOKEN-1000053", "scriptHash": "6f08f54a8783394ddbf278d44cb37cff23402538a347436dcbd6474c", "purpose": "SPEND", "type": "PLUTUS", "plutusVersion": 1 },
+    { "name": "Vault TOKEN-1000053 Token", "scriptHash": "62c7123fe367f843e8a40e59073303d33cba575898c1bbc2600b2dd6", "purpose": "MINT", "type": "PLUTUS", "plutusVersion": 1 },
+    { "name": "Vault TOKEN-1000054", "scriptHash": "bdd585e55991095cf7004934212f9c2cb0ea480f138d1afc84d841f5", "purpose": "SPEND", "type": "PLUTUS", "plutusVersion": 1 },
+    { "name": "Vault TOKEN-1000054 Token", "scriptHash": "3c0a75704f8e234edd90414f4779b4353f1b0e755386bbb953889bd5", "purpose": "MINT", "type": "PLUTUS", "plutusVersion": 1 },
+    { "name": "Vault TOKEN-1000055", "scriptHash": "d54ce8d9ec974cd27c463d978d6db95af22b8d564153e8daf823fe63", "purpose": "SPEND", "type": "PLUTUS", "plutusVersion": 1 },
+    { "name": "Vault TOKEN-1000055 Token", "scriptHash": "5effa09269c54629bd9c066e25a707ac2a62d5c036b1f7a21af476ce", "purpose": "MINT", "type": "PLUTUS", "plutusVersion": 1 },
+    { "name": "Vault NFT-1000040", "scriptHash": "aa6c2c22b57d29eeb918dc83a0968d0951474f355916ab26b718a3e3", "purpose": "SPEND", "type": "PLUTUS", "plutusVersion": 1 },
+    { "name": "Vault NFT-1000040 Token", "scriptHash": "59f015ec7698514a3e163434f5cbcdfb09c84f1cab658fa250254b2b", "purpose": "MINT", "type": "PLUTUS", "plutusVersion": 1 },
+    { "name": "SafeSwap Order", "scriptHash": "43b5081de3a2abc9628b43848b44a44815a387485aaf6e022e00510d", "purpose": "SPEND", "type": "PLUTUS", "plutusVersion": 3 },
+    { "name": "SafeSwap Order Reference", "scriptHash": "3a135f776ad3c54b016bf6f7af79e99a1294be7149557be754fc3fcf", "purpose": "SPEND", "type": "PLUTUS", "plutusVersion": 3 },
+    { "name": "Vault TOKEN-1000043", "scriptHash": "c01033ac836144b683f9648cbf2bd2e46f3da31994afe34d41b144da", "purpose": "SPEND", "type": "PLUTUS", "plutusVersion": 1 },
+    { "name": "Vault TOKEN-1000043 Token", "scriptHash": "c2604e3b8c81a048ca427437552d659055be82d157ff8190a64030b5", "purpose": "MINT", "type": "PLUTUS", "plutusVersion": 1 },
+    { "name": "Vault TOKEN-1000045", "scriptHash": "1e562cc62975d2b9ffe6cb0cce85a020d19152555b850f5959668fda", "purpose": "SPEND", "type": "PLUTUS", "plutusVersion": 1 },
+    { "name": "Vault NFT-1000038", "scriptHash": "14fb0ed7dc31c9d92f588d3ea071e12ec6a23b80c5f54614bf58ddd0", "purpose": "SPEND", "type": "PLUTUS", "plutusVersion": 1 }
   ],
   "scriptMappings": {
     "names": {

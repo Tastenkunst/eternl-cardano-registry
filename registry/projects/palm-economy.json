@@ -1,0 +1,18 @@
+{
+  "label": "PALM Economy",
+  "category": "DEFI",
+  "subCategory": "STAKING",
+  "summary": "PALM staking for the Palmyra ecosystem.",
+  "link": {
+    "website": "https://palmeconomy.io/"
+  },
+  "scripts": [
+    {
+      "name": "Staking Proxy Guard",
+      "scriptHash": "219ad85cb7cb300f3d315e5b8469de05ae79e8135c318d1d0d0de690",
+      "purpose": "MINT",
+      "type": "PLUTUS",
+      "plutusVersion": 3
+    }
+  ]
+}

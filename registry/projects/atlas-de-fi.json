@@ -1,0 +1,25 @@
+{
+  "label": "Atlas DeFi",
+  "category": "DEFI",
+  "subCategory": "STAKING",
+  "summary": "ATLAS token staking.",
+  "link": {
+    "website": "https://atlas-defi.com/"
+  },
+  "scripts": [
+    {
+      "name": "ATLAS Stake",
+      "scriptHash": "eb55e440da235c80974c7883b0920c06b31ddac66c12c238626266e9",
+      "purpose": "MINT",
+      "type": "PLUTUS",
+      "plutusVersion": 3
+    },
+    {
+      "name": "ATLAS Configuration",
+      "scriptHash": "f2496a27f1187a2d9e048464381521cb55ed7ea4d6ba999e9b4f9c0c",
+      "purpose": "SPEND",
+      "type": "PLUTUS",
+      "plutusVersion": 3
+    }
+  ]
+}
